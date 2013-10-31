@@ -6,15 +6,14 @@
 - [[Install Python 3.3|Install Python]]
 - [[Install virtualenv|Install virtualenv]]
 - Install zip and 7-zip (e.g., `apt-get install -y zip unzip p7zip-full`)
-- (Optional) [[Install Apache & PHP|Install Apache PHP]]
 
 ## 2. Clone Repository
 
 ```sh
 cd path/to/working/directory
-git clone git@git.suttacentral.net:suttacentral.git
+git clone git@github.com:suttacentral/suttacentral.git suttacentral
 cd suttacentral
-git clone git@git.suttacentral.net:suttacentral-text.git text
+git clone git@github.com:suttacentral/suttacentral-text.git text
 ```
 
 ## 3. Create a virtualenv
@@ -33,37 +32,25 @@ pip install -r requirements.txt
 ## 5. Edit Configuration
 
 Copy `local.conf-example` to `local.conf` and edit accordingly. If you're
-starting from scratch, you probably don't need edit anything as the
-defaults are suitable.
+starting from scratch, you don't need edit anything as the defaults are
+suitable.
 
 ## 6. Setup Database
 
 ```sh
-make create-db-user
 make setup-db-auth
-make fetch-db-export
-make create-db
-make load-db
+make create-db-user
+make reset-db
 ```
 
 If prompted, enter the MySQL root password for your local machine. If you never set one, it's probably blank (i.e., press enter/return).
 
-## 7. (Optional) Setup Apache & PHP
+## 7. Test
 
-*This is only necessary if you're doing PHP development.*
+Run the server:
 
-Create an Apache config for your local environment; something like:
-
-```apache
-  <VirtualHost *:80>
-    ServerName suttacentral.local
-    DocumentRoot /path/to/suttacentral/php
-    <Directory /path/to/suttacentral/php>
-      AllowOverride all
-      Order allow,deny
-      Allow from all
-    </Directory>
-  </VirtualHost>
+```sh
+make server
 ```
 
-Copy `php/includes/db.inc.php-example` to `php/includes/db.inc.php` and update it accordingly. Then restart Apache with `sudo apachectl restart`.
+Then browse to http://localhost:8800/
