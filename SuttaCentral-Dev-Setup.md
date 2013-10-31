@@ -53,4 +53,4 @@ Run the server:
 make server
 ```
 
-Then browse to http://localhost:8800/
+Then browse to <http://localhost:8800/>.
