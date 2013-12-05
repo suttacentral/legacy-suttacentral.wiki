@@ -1,8 +1,8 @@
 # Install virtualenv
 
 ```sh
-sudo easy_install virtualenv
-sudo easy_install virtualenvwrapper
+sudo easy_install pip
+sudo pip install virtualenv virtualenvwrapper
 ```
 
 ## User Setup
