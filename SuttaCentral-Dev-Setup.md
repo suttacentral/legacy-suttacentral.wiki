@@ -31,26 +31,25 @@ pip install -r requirements.txt
 
 ## 5. Edit Configuration
 
-Copy `local.conf-example` to `local.conf` and edit accordingly. If you're
-starting from scratch, you don't need edit anything as the defaults are
-suitable.
+Copy `local.conf-example` to `local.conf`. You probably don't need edit
+anything as the defaults are suitable.
 
 ## 6. Setup Database
 
 ```sh
-make setup-db-auth
-make create-db-user
-make reset-db
+invoke db.setup
+invoke db.reset
 ```
 
-If prompted, enter the MySQL root password for your local machine. If you never set one, it's probably blank (i.e., press enter/return).
+When prompted, enter the MySQL root password for your local machine. If you
+never set one, it's probably blank (i.e., press enter/return).
 
 ## 7. Test
 
 Run the server:
 
 ```sh
-make server
+invoke server
 ```
 
 Then browse to <http://localhost:8800/>.
