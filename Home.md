@@ -1,11 +1,17 @@
 # SuttaCentral Wiki Home
 
+## Getting Started
+
 - [[1st Time Setup|Setup]]
 - [[Tasks & Commands|Tasks]]
 
-## Editing the Wiki Locally
+## Editing the Wiki
 
-To read/edit this documentation locally, make sure you have [[Git|Install Git]] and [[Ruby|Install Ruby]] installed, and then:
+Feel free to make changes via Github.
+
+If you wish to make changes on your local machine via [[Git|Install Git]],
+you can use [[Gollum|https://github.com/gollum/gollum]]. You will first need
+[[Ruby|Install Ruby]] installed. Then:
 
 ```sh
 sudo apt-get install -y libxslt1-dev libxml2-dev # Ubuntu only
@@ -16,7 +22,7 @@ bundle # installs the required Ruby gems
 gollum # starts the wiki server
 ```
 
-You can browse and edit the wiki at <http://localhost:4567>. See [[Git Howto]] for more information on how to keep your local wiki in sync with the master wiki.
+Then point your browser to <http://localhost:4567>.
 
 ## Installation Notes
 
