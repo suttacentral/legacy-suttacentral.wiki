@@ -6,7 +6,7 @@
 - [[Tasks & Commands|Tasks]]
 
 Also, feel free to join the
-[SuttaCentral discussion group](https://groups.google.com/forum/#!forum/suttacentral-dev)
+[SuttaCentral discussion group](https://groups.google.com/forum/#!forum/suttacentral)
 and/or the
 [SuttaCentral development discussion group](https://groups.google.com/forum/#!forum/suttacentral-dev).
 
