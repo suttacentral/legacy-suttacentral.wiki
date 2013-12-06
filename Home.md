@@ -2,13 +2,6 @@
 
 - [[1st Time Setup|Setup]]
 - [[Tasks & Commands|Tasks]]
-- [[Install Apache & PHP|Install Apache PHP]]
-- [[Install Firewall]]
-- [[Install Git]]
-- [[Install MySQL]]
-- [[Install Python]]
-- [[Install Ruby]]
-- [[Install virtualenv]]
 
 ## Editing the Wiki Locally
 
@@ -24,3 +17,12 @@ gollum # starts the wiki server
 ```
 
 You can browse and edit the wiki at <http://localhost:4567>. See [[Git Howto]] for more information on how to keep your local wiki in sync with the master wiki.
+
+## Installation Notes
+
+- [[Install Firewall]]
+- [[Install Git]]
+- [[Install MySQL]]
+- [[Install Python]]
+- [[Install Ruby]]
+- [[Install virtualenv]]
