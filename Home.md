@@ -5,12 +5,17 @@
 - [[1st Time Setup|Setup]]
 - [[Tasks & Commands|Tasks]]
 
+Also, feel free to join the
+[SuttaCentral discussion group](https://groups.google.com/forum/#!forum/suttacentral-dev)
+and/or the
+[SuttaCentral development discussion group](https://groups.google.com/forum/#!forum/suttacentral-dev).
+
 ## Editing the Wiki
 
 Feel free to make changes via Github.
 
 If you wish to make changes on your local machine via [[Git|Install Git]],
-you can use [[Gollum|https://github.com/gollum/gollum]]. You will first need
+you can use [Gollum](https://github.com/gollum/gollum). You will first need
 [[Ruby|Install Ruby]] installed. Then:
 
 ```sh
@@ -22,7 +27,7 @@ bundle # installs the required Ruby gems
 gollum # starts the wiki server
 ```
 
-Then point your browser to <http://localhost:4567>.
+Then point your browser to <http://localhost:4567/>.
 
 ## Installation Notes
 
