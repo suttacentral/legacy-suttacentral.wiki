@@ -1,6 +1,6 @@
 # SuttaCentral Wiki Home
 
-- [[SuttaCentral Developer Setup|SuttaCentral Dev Setup]]
+- [[1st Time Setup|Setup]]
 - [[Tasks & Commands|Tasks]]
 - [[Install Apache & PHP|Install Apache PHP]]
 - [[Install Firewall]]
