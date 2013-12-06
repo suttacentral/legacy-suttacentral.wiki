@@ -14,9 +14,9 @@ You can also use the shortcut `inv`:
 
 To get help for a command:
 
-   invoke --help <command>
+    invoke --help <command>
 
-## Common
+## Basics
 
 To run the local development server:
 
