@@ -10,6 +10,12 @@ Also, feel free to join the
 and/or the
 [SuttaCentral development discussion group](https://groups.google.com/forum/#!forum/suttacentral-dev).
 
+## Git Workflow
+
+- [[Branching]]
+
+**...more TBD...**
+
 ## Editing the Wiki
 
 Feel free to make changes via Github.
