@@ -14,3 +14,9 @@ invoke deploy.staging.<full|quick> --branch=my-awesome-feature
 ```
 
 Once you set a branch, it will stay on that branch until you change it again (you don't need to specify --branch=...).
+
+To delete a remote branch:
+
+```sh
+git push origin :my-awesome-feature
+```
