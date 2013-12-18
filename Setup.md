@@ -2,7 +2,6 @@
 
 ## 1. Install Dependencies
 
-- [[Install MySQL Server|Install MySQL]]
 - [[Install Python 3.3|Install Python]]
 - [[Install virtualenv|Install virtualenv]]
 - Install zip and 7-zip (e.g., `apt-get install -y zip unzip p7zip-full`)
@@ -13,7 +12,7 @@
 cd path/to/working/directory
 git clone git@github.com:suttacentral/suttacentral.git suttacentral
 cd suttacentral
-git clone git@github.com:suttacentral/suttacentral-text.git text
+git clone git@github.com:suttacentral/suttacentral-data.git data
 ```
 
 ## 3. Create a virtualenv
@@ -34,17 +33,7 @@ pip install -r requirements.txt
 Copy `local.conf-example` to `local.conf`. You probably don't need edit
 anything as the defaults are suitable.
 
-## 6. Setup Database
-
-```sh
-invoke db.setup
-invoke db.reset
-```
-
-When prompted, enter the MySQL root password for your local machine. If you
-never set one, it's probably blank (i.e., press enter/return).
-
-## 7. Test
+## 6. Run the Server
 
 Run the server:
 
