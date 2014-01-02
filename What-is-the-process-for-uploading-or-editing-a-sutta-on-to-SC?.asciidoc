@@ -1,0 +1,15 @@
+For people that are not involved with the project and don't have much technical experience with tools like Git or GitHub, the easiest way to upload and/or edit a sutta on SC would be to contact the SC team and make the request. This could be done be emailing the SuttaCentral discussion group (https://groups.google.com/forum/#!forum/suttacentral), or leave a note on the Feedback website (http://suttacentral.userecho.com/)? 
+
+For people that are not involved with the project but have the appropriate technical experience, they can fork the appropriate project and create a pull request on GitHub. For more information, see articles like https://help.github.com/articles/using-pull-requests. 
+
+For people actively involved with the project that aren't web developers, they'll probably want to get set up with the tools to make changes by following this process:
+
+1) Get an account on GitHub (https://github.com/)
+2) Download and install the GitHub for Windows Or Mac Client (http://windows.github.com/, http://mac.github.com/).
+3) Download and install LibreOffice (https://www.libreoffice.org/download).
+
+After this is complete, a member of the SC team may add the new member to the SuttaCentral editors team and then ‘clone’ the ‘’suttacentral-data’’ repository to the user’s computer.
+
+The new member will then be able to edit and add files. For example, edit a file, save the change, make a ’’commit’’ and then synchronized the change to GitHub.
+
+For more information about Git clients see http://git-scm.com/downloads/guis.
