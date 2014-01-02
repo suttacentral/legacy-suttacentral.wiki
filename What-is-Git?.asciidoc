@@ -24,11 +24,18 @@ Git stores each revision of a file as a unique blob. The relationships between t
 Footnotes:
 
 1 Distributed revision control (DRCS) takes a peer-to-peer approach to version control, as opposed to the client-server approach of centralized systems. Rather than a single, central repository on which clients synchronize, each peer's working copy of the codebase is a complete repository. Distributed revision control synchronizes repositories by exchanging patches (sets of changes) from peer to peer.
+
 2 Version control management of information that is documented and regularly revised, edited and updated.
+
 3 A hierarchical file system that contains, files and directories, records of changes in the repository, a set of commit objects and a set of references to commit objects, called heads.
-4 Secure Hashing Algorithm – 1; a type of cryptographic hashing algorithm used to protect sensitive information.
-5 An irreversible fixed length value created by the hashing algorithm
+
+4 Secure Hashing Algorithm - 1; a type of cryptographic hashing algorithm used to protect sensitive information.
+
+5 An irreversible fixed length value created by the hashing algorithm.
+
 6 A software library used for data compression.
+
 7 A way of storing or transmitting data in the form of differences between sequential data rather than complete files.
+
 
 Reference: Wikipedia.
