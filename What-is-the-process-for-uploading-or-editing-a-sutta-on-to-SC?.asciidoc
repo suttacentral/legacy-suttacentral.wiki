@@ -5,7 +5,9 @@ For people that are not involved with the project but have the appropriate techn
 For people actively involved with the project that aren't web developers, they'll probably want to get set up with the tools to make changes by following this process:
 
 1) Get an account on GitHub (https://github.com/)
+
 2) Download and install the GitHub for Windows Or Mac Client (http://windows.github.com/, http://mac.github.com/).
+
 3) Download and install LibreOffice (https://www.libreoffice.org/download).
 
 After this is complete, a member of the SC team may add the new member to the SuttaCentral editors team and then ‘clone’ the ‘’suttacentral-data’’ repository to the user’s computer.
