@@ -38,4 +38,15 @@ Footnotes:
 7 A way of storing or transmitting data in the form of differences between sequential data rather than complete files.
 
 
-Reference: Wikipedia.
+References:
+
+http://en.wikipedia.org/wiki/Git_(software)
+
+http://en.wikipedia.org/wiki/Distributed_revision_control
+
+http://en.wikipedia.org/wiki/Hierarchical_File_System
+
+http://en.wikipedia.org/wiki/Zlib
+
+http://en.wikipedia.org/wiki/Delta_compression
+
