@@ -1,3 +1,4 @@
-SuttaCentral was not developed in any 'tool' per se. It's a Python application that uses a number of components and tools, including Git, Github, Python, and more. At a very basic level, it's just a bunch of files.
+SuttaCentral was not developed in any 'tool' per se. It's a Python application that uses a number of components and tools, including Git https://github.com/suttacentral/suttacentral/wiki/What-is-Git%3F
+, Github, Python, and more. At a very basic level, it's just a bunch of files.
 
 The SuttaCentral files are stored in a git repository. These git repositories are hosted and managed by GitHub.
