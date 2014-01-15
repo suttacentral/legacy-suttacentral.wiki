@@ -1,6 +1,6 @@
-In software development, Git is a distributed revision control1 and source code management (SCM)2 system with an emphasis on speed.
+In software development, Git is a distributed revision control(1) and SCM (source code management)(2) system with an emphasis on speed.
 
-Every Git working directory is a full-fledged repository3 with complete history and full version tracking capabilities, not dependent on network access or a central server.
+Every Git working directory is a full-fledged repository(3) with complete history and full version tracking capabilities, not dependent on network access or a central server.
 
 Git has two data structures: a mutable index (also called stage or cache) that caches information about the working directory and the next revision to be committed; and an immutable, append-only object database.
 
@@ -16,26 +16,26 @@ The object database contains four types of objects:
 
 The index serves as connection point between the object database and the working tree.
 
-Each object is identified by a SHA-14 hash5 of its contents. Git computes the hash, and uses this value for the object's name. The object is put into a directory matching the first two characters of its hash. The rest of the hash is used as the file name for that object.
+Each object is identified by a SHA-1(4) hash(5) of its contents. Git computes the hash, and uses this value for the object's name. The object is put into a directory matching the first two characters of its hash. The rest of the hash is used as the file name for that object.
 
-Git stores each revision of a file as a unique blob. The relationships between the blobs can be found through examining the tree and commit objects. Newly added objects are stored in their entirety using zlib6 compression. This can consume a large amount of disk space quickly, so objects can be combined into packs, which use delta compression7 to save space, storing blobs as their changes relative to other blobs.
+Git stores each revision of a file as a unique blob. The relationships between the blobs can be found through examining the tree and commit objects. Newly added objects are stored in their entirety using zlib(6) compression. This can consume a large amount of disk space quickly, so objects can be combined into packs, which use delta compression(7) to save space, storing blobs as their changes relative to other blobs.
 
 
 Footnotes:
 
-1 Distributed revision control (DRCS) takes a peer-to-peer approach to version control, as opposed to the client-server approach of centralized systems. Rather than a single, central repository on which clients synchronize, each peer's working copy of the codebase is a complete repository. Distributed revision control synchronizes repositories by exchanging patches (sets of changes) from peer to peer.
+(1) DRCS (distributed revision control) takes a peer-to-peer approach to version control, as opposed to the client-server approach of centralized systems. Rather than a single, central repository on which clients synchronize, each peer's working copy of the codebase is a complete repository. Distributed revision control synchronizes repositories by exchanging patches (sets of changes) from peer to peer.
 
-2 Version control management of information that is documented and regularly revised, edited and updated.
+(2) Version control management of information that is documented and regularly revised, edited and updated.
 
-3 A hierarchical file system that contains, files and directories, records of changes in the repository, a set of commit objects and a set of references to commit objects, called heads.
+(3) A hierarchical file system that contains, files and directories, records of changes in the repository, a set of commit objects and a set of references to commit objects, called heads.
 
-4 Secure Hashing Algorithm - 1; a type of cryptographic hashing algorithm used to protect sensitive information.
+(4) Secure Hashing Algorithm - 1; a type of cryptographic hashing algorithm used to protect sensitive information.
 
-5 An irreversible fixed length value created by the hashing algorithm.
+(5) An irreversible fixed length value created by the hashing algorithm.
 
-6 A software library used for data compression.
+(6) A software library used for data compression.
 
-7 A way of storing or transmitting data in the form of differences between sequential data rather than complete files.
+(7) A way of storing or transmitting data in the form of differences between sequential data rather than complete files.
 
 
 References:
