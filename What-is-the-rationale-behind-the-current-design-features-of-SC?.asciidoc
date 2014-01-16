@@ -1,0 +1,3 @@
+SuttaCentral is designed with simplicity in mind; information that the user is looking for should be readily available and easy to find.
+
+SC It is not meant to be a site one lingers on, but a utility for finding the text or information that one needs as quickly as possible.
