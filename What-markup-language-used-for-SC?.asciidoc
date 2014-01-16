@@ -1,4 +1,4 @@
-SC uses HTML5 as the current markup language for is web page layout.
+SC uses HTML5 as the current markup(1) language for is web page layout.
 
 
 Footnotes:
