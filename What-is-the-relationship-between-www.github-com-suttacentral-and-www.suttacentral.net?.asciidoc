@@ -1,4 +1,4 @@
-GitHub is where SuttaCentral's source code and data is stored and managed. It is like a very sophisticated shared folder (eg, Dropbox, Google Drive, etc.).
+ is where SuttaCentral's source code and data is stored and managed. It is like a very sophisticated shared folder (eg, Dropbox, Google Drive, etc.).
 
 SC was originally (2007) a LAMP application (Linux, Apache, MySQL, PHP https://en.wikipedia.org/wiki/LAMP_%28software_bundle%29). Basically that means it's somewhat like websites created in a web development too such as Dreamweaver, but also has software elements that adjusted the output. For example, it pulled out data from the database (MySQL) and to performed search functionality; two things that can't be done with a simple website created with tools like Dreamweaver.
 
