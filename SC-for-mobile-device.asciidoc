@@ -1,0 +1,3 @@
+A mobile site was implemented using CSS media device-width. This automatically detects the screen-size and presents the mobile site for small screens, however, as of November 2012, testing of this functionality was still required on iPhone and Android.
+
+Under the minimal header on the mobile home page is a list of the collections. This is simply a reorganized version of the table on the standard home page, created by using display:block on table elements.
