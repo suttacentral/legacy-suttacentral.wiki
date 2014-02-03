@@ -1,0 +1,1 @@
+All structural elements are specified in terms of % (of the containing block) or em (i.e. proportional to font size.) Pages resize gracefully to well under half the width of most screens. This improves flexibility and usability.
