@@ -1,34 +1,34 @@
-1. <meta charset="UTF-8" />
+* <meta charset="UTF-8" />
 
 Makes browser use Unicode character set.
 
 
-2. <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+* <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
 
 Forces IE to use either Chrome frame if installed, or the latest installed engine for IE. This technically breaks HTML5 validation.
 
 
-3. <title>SuttaCentral—Early Buddhist texts, translations, and parallels</title>
+* <title>SuttaCentral—Early Buddhist texts, translations, and parallels</title>
 
 Appears in tab. This is best adapted per page using identifiers. The favicon will still indicate we are on SC.
 <title>DN1-en</title>
 
 
-4. <meta name="viewport" content="width=device-width">
+* <meta name="viewport" content="width=device-width">
 
 Tell iOS to scale a webpage to a 1:1 pixel ratio when the page loads
 
 
-5. <meta name="author" content="Bhikkhu Analayo">
+* <meta name="author" content="Bhikkhu Analayo">
 
 List author or translator when relevant. Include link to author home page.
 
 
-6. <meta name="keywords" content="agamas, buddhism, samyukta, translation, impermanence">
+* <meta name="keywords" content="agamas, buddhism, samyukta, translation, impermanence">
 
 Supplies keywords. These can be added by hand, or automatically derived from the indexs from English translations. They are usually not significant for search engines. But they can be extracted and given as a list of "tags" to help navigation. The tags themselves should be marked with <a rel="tag">
 
 
-7. <script type="text/javascript" src="jquery.min.js"></script>
+* <script type="text/javascript" src="jquery.min.js"></script>
 
 Calls jquery library for javascript functions.
