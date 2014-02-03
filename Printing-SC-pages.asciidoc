@@ -1,0 +1,3 @@
+A print sheet was included in the CSS which strips the header and footer, and displays the basic tables, omitting the detailed information found in the pop-ups. Table head and foot print at the top and bottom of multi-page tables; a behaviour which, as of November 2012, is respected in Firefox but not Chrome (on Ubuntu). Also, as of this date, it is not possible to prohibit page breaks inside table cells with CSS. Until this is fixed, printing is recommended from Firefox and possibly Internet Explorer. 
+
+Most browsers will natively allow a choice to print to file (pdf) or to paper.
