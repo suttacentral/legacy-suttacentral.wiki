@@ -1,4 +1,4 @@
-GitHub is a web-based hosting service for software development projects that use the Git[https://github.com/suttacentral/suttacentral/wiki/What-is-Git%3F] revision control system.
+GitHub is a web-based hosting service for software development projects that use the [Git](https://github.com/suttacentral/suttacentral/wiki/What-is-Git%3F) revision control system.
 
 GitHub offers both paid plans for private repositories, and free accounts for open source projects.
 
