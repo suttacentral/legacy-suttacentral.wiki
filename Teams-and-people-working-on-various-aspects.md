@@ -1,4 +1,4 @@
-**Hindi** 
+##Hindi 
 *   Hi-Tech (Typing, proofing, OCR, HTML) 
     *   Jatin 
     *   Shiksha 
@@ -7,17 +7,17 @@
 *   Anand (Hindi typing) 
 *   KTS Sarao (advice)
 
-**Tamil** 
+##Tamil 
 *   Ravichandra 
 *   Tamil Buddhist Society
 
-**Vietnam** 
+##Vietnam 
 *   Tai (Programming, Vietnamese) 
 *   Binh Anson (Texts, advice) 
 *   Gia Hieu (Advice, support) 
 *   Indacanda (translations)
 
-**Sri Lanka** 
+##Sri Lanka 
 *   IT Firm? 
     *   Heshan (managment, support) 
     *   Pulasthi (SEO) 
@@ -26,67 +26,75 @@
 *   Nyanatusita (advice) 
 *   aathaapi.org (consultation)
 
-**Fonts** 
+##Fonts 
 *   Rosetta 
     *   David Brezina 
     *   another 
     *   another 
 *   Andrew Glass (advice)
 
-**Myanmar** 
+##Myanmar 
 *   John Nishinaga (markup) 
 *   Win??
 
-**Thai** 
+##Thai 
 *   Dheerayupa 
 *   Mahacula 
     *   ?? 
     *   ?? 
 *   IT helper
 
-**Cambodian** 
+##Cambodian 
 *   ??
 
-**Indonesian** 
+##Indonesian 
 *   ??
 
-**Polish** 
+##Polish 
 *   Piotr
 
-**German** 
+##German 
 *   Vimala 
 *   Maria Backes
 
-**French** 
+##French 
 *   Vimala 
 *   Maria Backes
 
-**Dutch** 
+##Dutch 
 *   Vimala 
 *   Maria Backes
 
-**Spanish** 
+##Spanish 
 *   Bosque Theravada 
     *   Anton 
     *   Sabrina
 
-**Tibetan** 
+##Tibetan 
 *   Dhammadinna (Upayika) 
 *   Jampa Tsedroen (advice) 
 *   Tibetan text site guy???
 
-**Korean** 
+##Korean 
 *   Khemacara
 
-**English** 
+##English 
 *   Bhikkhu Bodhi (translations) 
 *   Anandajoti (translations) 
 *   Analayo (translations)
 
-**Norwegian** 
+##Norwegian 
 *   Translation guy
 
-**Hungarian** 
+##Hungarian 
 *   Uni translation team
 
-**Italian** **Portugese** **Russian** **Arabic** **Swahili**
+##Italian 
+
+##Portugese 
+
+##Russian 
+
+##Arabic 
+
+##Swahili
