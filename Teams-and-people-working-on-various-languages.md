@@ -44,40 +44,41 @@
 *    Piotr Marcinow marcinoow@gmail.com
 
 ##German 
-*   Vimala 
-*   Maria Backes
+*   Vimala margaretha.dejonge@gmail.com
+*   Maria Backes mabackes@arcor.de
 
 ##French 
-*   Vimala 
-*   Maria Backes
+*   Vimala margaretha.dejonge@gmail.com
+*   Maria Backes mabackes@arcor.de
 
 ##Dutch 
-*   Vimala 
-*   Maria Backes
+*   Vimala margaretha.dejonge@gmail.com
+*   Maria Backes mabackes@arcor.de
 
 ##Spanish 
 *   Bosque Theravada 
-    *   Anton 
-    *   Sabrina
+    *   Anton Baron antonbaron@gmail.com
+    *   Sabrina upasika.lotodejade@gmail.com
 
 ##Tibetan 
-*   Dhammadinna (Upayika) 
-*   Jampa Tsedroen (advice) 
-*   Tibetan text site guy???
+*   Dhammadinna (Upayika) dhammadinnaa@gmail.com
+*   Jampa Tsedroen (advice) JampaTsedroen@gmx.de
+*   Paul Hackett <ph2046@columbia.edu> [AIBS](http://www.aibs.columbia.edu/databases/)
 
 ##Korean 
-*   Khemacara
+*   Khemacara khemacarakorea@gmail.com
 
 ##English 
-*   Bhikkhu Bodhi (translations) 
-*   Anandajoti (translations) 
-*   Analayo (translations)
+*   Bhikkhu Bodhi (translations) venbodhi@gmail.com
+*   Anandajoti Bhikkhu anandajoti@gmail.com
+*   Analayo (translations) sl.analayo@gmail.com
 
 ##Norwegian 
-*   Translation guy
+*   ???
 
 ##Hungarian 
-*   Uni translation team
+*   Farkas Pál hhamso@gmail.com http://www.tkbf.hu/oktatas/oktatok/farkas-pal
+*   Tibor Körtvélyesi kortetibor@gmail.com  http://www.tkbf.hu/oktatas/oktatok/kortvelyesi-tibor http://dhammadipa.hu/en/node/89
 
 ##Italian 
 
