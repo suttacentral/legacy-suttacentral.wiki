@@ -12,4 +12,3 @@
 
 * [Vinaya] (http://www.dli.gov.in/cgi-bin/metainfo.cgi?&title1=Vinay%20-%20Pitak%20&author1=Sankrityayan,%20Rahul&subject1=Literature&year=1935%20&language1=hindi&pages=626&barcode=99999990069073&author2=&identifier1=&publisher1=Mahabodhi%20Sabha,%20Sarnath%20&contributor1=&vendor1=NONE&scanningcentre1=Banasthali%20University&slocation1=NONE&sourcelib1=Digamber%20Jain%20Atishay%20Kshetra,%20Jain%20Vidhya%20Sansthan%20Library,%20Shri%20Mahaveer%20Ji,%20(Karauli%20)&scannerno1=0&digitalrepublisher1=Digital%20Library%20Of%20India&digitalpublicationdate1=2010-08-00&numberedpages1=&unnumberedpages1=&rights1=Copyright%20permitted&copyrightowner1=&copyrightexpirydate1=&format1=Tagged%20Image%20File%20Format%20&url=/data9/upload/0266/642) (Note: there are other Vinaya vols. on dli.gov, search "pitak". I am not sure if these are additional volumes or just repetitions.)
 
-Also see: http://www.sanskritdocuments.org/tfic/
