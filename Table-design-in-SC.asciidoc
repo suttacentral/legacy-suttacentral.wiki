@@ -33,8 +33,9 @@ The tables now use the full semantic markup made available by HTML5. Here is the
 <tr>
 </tbody>
 <tfoot>				(Defines footer area, usually used for footnotes.)
-<tr colspan=”2”>
+<tr colspan="2">
 <td><td>		(Notes.)
 <tr>
 </tfoot>
 </table>
+
