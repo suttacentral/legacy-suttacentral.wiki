@@ -6,7 +6,7 @@ The base font for the site is [Skolar](http://www.rosettatype.com/Skolar). The S
 
 * includes the various extended characters required for texts on the SC site.
 
-In addition, David has expanded Skolar to include [Vietnamese glyphs](http://rosettatype.com/index.php?action=portal/viewContent&cntId_content=3028&id_section=141) for SC. 
+In addition, David has expanded [Skolar](http://www.rosettatype.com/Skolar) to include [Vietnamese glyphs](http://rosettatype.com/index.php?action=portal/viewContent&cntId_content=3028&id_section=141) for SC. 
 
 SC continues to work with David and his team to develop multi-lingual fonts. In 2014 we developed a full set of Indology fonts including [Skolar for Devanagari](http://www.rosettatype.com/Skolar%20Devanagari), [Lumen](http://www.typographyserved.com/gallery/Lumen/4512489) for Burmese and Thai texts, and the [award winning](http://www.granshan.org/) [Serendip](http://www.rafaelsaraiva.com/) for Sinhala.
 
