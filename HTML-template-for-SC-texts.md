@@ -1,4 +1,10 @@
-    <div class="hgroup">    /*collects the main sutta title information. This can be somewhat freely structured,                        this is an example.*/
+    <div id="metaarea">
+        <p>Here is the metadata for the text. It contains such things as the previous publisher, <cite class="book">Title of Book</cite>, or <cite class="essay">Title of Article</cite, <span class="author">Name of author or translator</span>, and so on.
+        </p>
+        <p>It should also give some information about the current text, such as who worked on preparing for SuttaCentral, any changes made, and so on. Mostly such information will be common among many texts, so it's fine to just have one separate file with the metadata in it along with the sutta text files. Otherwise just place it in its special <div> at the start or end of the sutta.
+        </p>
+    </div>
+    <div class="hgroup">    /*collects the main sutta title information. This can be somewhat freely structured, this is an example.*/
         <p class="division">Name of Nikaya, etc.</p>   /*optional*/
         <p class="subdivision">Name of Samyutta, etc.</p>   /*optional*/
         <h1>Title of Sutta</h1>
