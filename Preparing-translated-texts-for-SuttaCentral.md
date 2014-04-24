@@ -2,7 +2,7 @@
 
 This page gives general guidelines for transforming a text from its original format for use on SuttaCentral. Obviously the exact process will vary tremendously depending on the original format. Since the process is complex and will vary for each case, Suttacentral is happy to offer what assistance we can. But of course, we appreciate it if helpers show initiative and resourcefulness!
 
-There is a complementary description of the process of preparing texts that you may find at suttacentral.net/tools.
+There is a complementary description of the process of preparing texts that you may find at [suttacentral.net/tools](http://suttacentral.net/tools).
 
 ## Identification
 
@@ -30,7 +30,7 @@ SuttaCentral has developed a range of tools to help with this process. See sutta
 
 Programmers will of course use whatever tools they are used to. For others, we recommend using a good text editor, such as Sublime Text, Notepad ++, Geany, Kate, etc.
 
-It is not necessary to be a programmer to prepare these texts, however a reasonable facility with IT is required. Regular Expressions are a wonderful way to make large scale changes on massive bodies of text.
+It is not necessary to be a programmer to prepare these texts, however a reasonable facility with IT is required. [Regular Expressions](http://www.regular-expressions.info/) are a wonderful way to make large scale changes on massive bodies of text.
 
 ## Conversion
 
@@ -50,16 +50,15 @@ Note that the numbers will be absolutely positioned, which means that it doesn't
 
 In addition to using the tags, maintain a separate list of all the tags you use. That list should consist of pairs with the tag and a description of the tag. This informs us how exactly the tag is used, and the description can also be inserted as extra information in the text. For example:
 
-* wp    Paragraph number in the Wisdom Publications edition.
-* bs    Section number in the Random Person edition.
+    wp    Paragraph number in the Wisdom Publications edition.
+    rp    Section number in the Random Person edition.
 
 ## Niceties
 
-Texts in Suttacentral are distinguished by attention to detail in all matters of presentation. Take the time and care to ensure that the texts you are working on meet our standard. 
+Texts in SuttaCentral are distinguished by attention to detail in all matters of presentation. Take the time and care to ensure that the texts you are working on meet our standard. 
 
-* **Punctuation.** Ensure all punctuation is correct. Main examples include “proper quotation marks” not "straight marks"; correct “nesting of ‘quote marks’”; correct use of dashes (use hyphen to connect run-on words, en-dash for ranges of numbers etc, such as sections 4–6, and em-dash to offset text—like this—from the main sentence (one of these are spaced); single space after period; and probably a few more. Nandiya's script at suttacentral.net/tools does a great job of cleaning and correcting these things, but you need to check by hand.
+* **Punctuation.** Ensure all punctuation is correct. Main examples include “proper quotation marks” not "straight marks"; correct “nesting of ‘quote marks’”; correct use of dashes (use hyphen to connect run-on words, en-dash for ranges of numbers etc, such as sections 4–6, and em-dash to offset text—like this—from the main sentence (none of these are spaced); single space after period; and probably a few more. Nandiya's script at [suttacentral.net/tools](http://suttacentral.net/tools) does a great job of cleaning and correcting these things, but you need to check by hand.
 
 * **Local usage.** Different languages use different punctuation styles for quotes and the like. Ensure that your text uses the correct style for your language. For Chinese texts we use proper monospace punctuation. Note that what you see on the web is, if it's anything like English, not always the correct style. If in doubt, consult a proper style guide for your language. If there are some special items that SuttaCentral does not currently support, let us know and we will fix it. In addition, ensure that you use the correct Unicode glyph for any special characters in your language. If any of these are absent from the fonts we use on SuttaCentral, we will work with the font designers to include them.
 
 * **Diacritical marks.** Ensure that if your text uses any Pali terms that it has the correct diacritical marks. Do not accept substitutes, such as Velthuis with its doubled aa's. If there are no diacriticals, they should be added. If there are a lot of them, we can help. We run the file against a dictionary in your language, extract the non-native words, then add the marks, then put them back again.
-
