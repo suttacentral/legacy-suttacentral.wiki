@@ -25,6 +25,8 @@
 
     <p><span class="evam">Thus have I heard.</span> The Buddha was staying at Savatthi...</p>
 
+    <p>He spoke some words in <i>Pali</i>, then <em>emphasized</em> some words.
+
     <h2>Subheading</h2>
 
     <blockquote class="gatha">    /*verse*/
