@@ -1,7 +1,18 @@
     <div id="metaarea">
-        <p>Here is the metadata for the text. It contains such things as the previous publisher, <cite class="book">Title of Book</cite>, or <cite class="essay">Title of Article</cite, <span class="author">Name of author or translator</span>, and so on.
+        <p>Here is the metadata for the text. It contains such things as the previous publisher, 
+           <cite class="book">Title of Book</cite>, or <cite class="essay">Title of Article</cite, 
+           <span class="author">Name of author or translator</span>, and so on.
         </p>
-        <p>It should also give some information about the current text, such as who worked on preparing for SuttaCentral, any changes made, and so on. Mostly such information will be common among many texts, so it's fine to just have one separate file with the metadata in it along with the sutta text files. Otherwise just place it in its special <div> at the start or end of the sutta.
+        <p>It should also give some information about the current text,
+           such as who worked on preparing for SuttaCentral, any changes made, 
+           and so on. Mostly such information will be common among many texts, 
+           so it's fine to just have one separate file with the metadata in it 
+           along with the sutta text files. Otherwise just place it in its special 
+           <div> at the start or end of the sutta.
+        </p>
+        <p>By the way, the extra lines are added here just for the sake of Github's 
+           viewing pleasure. In your file, don't include any new lines except on 
+           block level HTML elements (<p>, <hX>, <ol>, etc.)
         </p>
     </div>
     <div class="hgroup">    /*collects the main sutta title information. This can be somewhat freely structured, this is an example.*/
