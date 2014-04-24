@@ -1,6 +1,8 @@
-# Introduction
+## Introduction
 
-This page gives general guidelines for transforming a text from its original format for use on SuttaCentral. Obviously the exact process will vary tremendously depending on the original format. Since the process is complex and wuill vary for each case, Suttacentral is happy to offer what assistance we can. But of course, we appreciate it if helpers show initiative and resourcefulness!
+This page gives general guidelines for transforming a text from its original format for use on SuttaCentral. Obviously the exact process will vary tremendously depending on the original format. Since the process is complex and will vary for each case, Suttacentral is happy to offer what assistance we can. But of course, we appreciate it if helpers show initiative and resourcefulness!
+
+There is a complementary description of the process of preparing texts that you may find at suttacentral.net/tools.
 
 ## Identification
 
@@ -32,7 +34,32 @@ It is not necessary to be a programmer to prepare these texts, however a reasona
 
 ## Conversion
 
-* **Basics.** Run scripts to convert to Unicode if necessary. In the case of Word documents, we need to clean all the cruft, using HTML tidy and other tools. 
+* **Basics.** Run scripts to convert to Unicode if necessary. In the case of Word documents, poorly formatted HTML and the like, we need to clean all the cruft, using HTML tidy and other tools. Sujato and Nandiya have experience doing this.
 
+* **Create HTML.** Each text for SuttaCentral must be in completely clean and semantic HTML. Please follow to the letter the template given [here](https://github.com/suttacentral/suttacentral/wiki/HTML-template-for-SC-texts). This means **NO** inline styles and the like, no new lines except on block level elements, no using `<br>` tags to make paragraphs, and so on. Also note that we use exclusively HTML5, so don't use `<br/>`, `<hr/>` and other deprecated forms. 
 
+## Marked up references
+
+In many cases reference data is included as plain text in a sutta file. This will typically include such things as the page number of the printed edition, and so on. In some cases there are several kinds of reference data in one text. For SuttaCentral all such reference data is marked up using distinct classes. 
+
+If your text uses a common form of reference, for example the page numbers of the PTS or Wisdom publications editions, then use an existing tag. If it is unique, then assign your own class for the tag. 
+
+So, let us assume this is the same as a text published by the Pali Text Society `<a class="pts">45</a>` or one published by Wisdom `<a class="wp">5</a>`. If it is a unique case then assign some meaningful class to it, such as the initials of the author <a class="rp">34</a>. That's all you have to do in the text itself. 
+
+Note that the numbers will be absolutely positioned, which means that it doesn't matter where they occur in the line, they will appear in the correct place in the margin. If you are unsure how to use the tags, consult with us. 
+
+In addition to using the tags, maintain a separate list of all the tags you use. That list should consist of pairs with the tag and a description of the tag. This informs us how exactly the tag is used, and the description can also be inserted as extra information in the text. For example:
+
+* wp    Paragraph number in the Wisdom Publications edition.
+* bs    Section number in the Random Person edition.
+
+## Niceties
+
+Texts in Suttacentral are distinguished by attention to detail in all matters of presentation. Take the time and care to ensure that the texts you are working on meet our standard. 
+
+* **Punctuation.** Ensure all punctuation is correct. Main examples include “proper quotation marks” not "straight marks"; correct “nesting of ‘quote marks’”; correct use of dashes (use hyphen to connect run-on words, en-dash for ranges of numbers etc, such as sections 4–6, and em-dash to offset text—like this—from the main sentence (one of these are spaced); single space after period; and probably a few more. Nandiya's script at suttacentral.net/tools does a great job of cleaning and correcting these things, but you need to check by hand.
+
+* **Local usage.** Different languages use different punctuation styles for quotes and the like. Ensure that your text uses the correct style for your language. For Chinese texts we use proper monospace punctuation. Note that what you see on the web is, if it's anything like English, not always the correct style. If in doubt, consult a proper style guide for your language. If there are some special items that SuttaCentral does not currently support, let us know and we will fix it. In addition, ensure that you use the correct Unicode glyph for any special characters in your language. If any of these are absent from the fonts we use on SuttaCentral, we will work with the font designers to include them.
+
+* **Diacritical marks.** Ensure that if your text uses any Pali terms that it has the correct diacritical marks. Do not accept substitutes, such as Velthuis with its doubled aa's. If there are no diacriticals, they should be added. If there are a lot of them, we can help. We run the file against a dictionary in your language, extract the non-native words, then add the marks, then put them back again.
 
