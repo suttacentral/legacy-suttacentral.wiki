@@ -1,10 +1,10 @@
-###Here are some pages that we might want to link to. They contain various resources for the study of Buddhism.
+###Here are some projects containing various resources for the study of Buddhism.
 
 *  Comprehensive list of texts in Taisho: http://en.wikisource.org/wiki/Portal_talk:Buddhism
 
 * An annotated list of online resources for the study of Buddhism in China: http://www.buddhiststudies.net/oicb.html
 
-* Early Buddhist Manuscripts project: http://ebmp.org/
+* Early Buddhist Manuscripts project: http://ebmp.org/. Contact Andrew Glass, Mark Allon, Ian Mcrabb
 
 * Relevant Electronic Resources for Chinese Classical Studies: http://www.princeton.edu/~classbib/02electr.htm
 
@@ -13,3 +13,5 @@
 * Shorter Samyukta Agama: http://buddhistinformatics.ddbc.edu.tw/BZA/
 
 * Agama Research Group at Dharma Drum: http://agamaresearch.ddbc.edu.tw/
+
+* Sifen Vinaya translation project. Contact Eric Goodell <egoodell@gmail.com>
