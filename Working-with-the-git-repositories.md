@@ -39,7 +39,7 @@ cd ~/suttacentral && git pull && cd data && git pull && cd ..
 If there are conflicts when you perform a pull, git will note that there are conflicts. Run `git gui` to see what is going on, if you install `meld` you will be able to get helpful three-way diffs. Using meld is a bit of an art, but basically you want the three columns to look the same (i.e. all three should have the correct content)
 If there are conflicts when you perform a push, git will complain and refuse to proceed. You will need to run `git pull` and resolve the conflicts, then run `git push` again.
 
-## Starting the server
+## Starting a server on your local machine
 
 In the suttacentral folder, run
 ```sh
@@ -49,14 +49,14 @@ It can be accessed in your browser at `http://localhost:8800`
 
 It is a good idea to test changes before pushing them, as if there is bad scss code you will get exceptions rather than pages.
 
-To deploy changes to staging, run:
+To deploy changes to staging (viewable at http://staging.suttacentral.net), run:
 ```sh
 invoke deploy.staging.quick
 ```
 
-To production:
+To production (viewable at http://suttacentral.net):
 ```sh
 invoke deploy.production.quick
 ```
 
-Remember any changes which break production, break the website, so be careful before running deploy.production.*,however merely pushing to git will never do any harm to the website, as the changes are not pulled to the server until `invoke deploy.*` is run.
+Remember any changes which break production, break the website, so be careful before running `invoke deploy.production.*`, however merely pushing to git will never do any harm to the website, nor will deploying to staging. Production will continue to use old code, until `invoke deploy.production` is run.
