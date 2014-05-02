@@ -41,6 +41,8 @@ If there are conflicts when you perform a push, git will complain and refuse to 
 
 ## Starting a server on your local machine
 
+It is a good idea to test changes before pushing them, as if there is bad scss or other code you will get exceptions or other errors rather than pages. To test the site, set up a local instance of the site as a server on your computer.
+
 To run a local copy of the server, using your local code and data, you need to activate the suttacentral python environment (which is not required merely for using git) and be in the suttacentral folder, the command `invoke server` will then start a local server.
 ```sh
 cd ~/suttacentral
@@ -49,7 +51,7 @@ invoke server
 ```
 It can be accessed in your browser at `http://localhost:8800`
 
-It is a good idea to test changes before pushing them, as if there is bad scss code you will get exceptions rather than pages.
+
 
 To deploy changes to staging (viewable at http://staging.suttacentral.net), run:
 ```sh
