@@ -1,6 +1,6 @@
 Beyerlein has the copyrights to many works, which we have obtained and everything is on palikanon.de and palikanon.com so easy to work with. They have also given us various translations of part of the KN, which are as of yet not on their websites.
 
-# Dīgha Nikāya - available translations
+# Dīgha Nikāya
 **Franke, Rudolf Otto** - in Auswahl übers. Göttingen: Vandenhoeck & Ruprecht; Leipzig: J. C. Hinrichs, 1913: digitized version on https://archive.org/details/dighanikayadasbu00franuoft – Only 16 suttas. Best translation we have at present and Vimala is working on the coding for SC.
 
 Others:
