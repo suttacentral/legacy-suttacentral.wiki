@@ -28,6 +28,12 @@ workon suttacentral
 pip install -r requirements.txt
 ```
 
+If the build fails on lxml, then additional dependencies are required:
+Ubuntu 13.04+
+```sh
+sudo apt-get install libxml2-dev libxslt1-dev zlib1g-dev
+```
+
 ## 5. Edit Configuration
 
 Copy `local.conf-example` to `local.conf`. You probably don't need edit
