@@ -11,7 +11,7 @@ and/or the
 [SuttaCentral development discussion group](https://groups.google.com/forum/#!forum/suttacentral-dev).
 
 ## Git Workflow
-
+- [[Working with the git repositories]]
 - [[Branching]]
 
 **...more TBD...**
