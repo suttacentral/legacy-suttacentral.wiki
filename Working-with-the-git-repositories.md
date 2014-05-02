@@ -4,12 +4,8 @@ First of all, know what branch you are working on. Normally this will be master,
 ```sh
 git checkout master
 ```
-This must be done separately in the sc and data repositories (if needed). If it doesn't work , try doing 
+This must be done separately in the sc and data repositories (if needed). If it doesn't work , try doing `git pull` first.
 
-```sh
-git pull
-```
-first.
 ## Pulling and pushing
 
 To get the latest code, templates, css, javascript, etc
