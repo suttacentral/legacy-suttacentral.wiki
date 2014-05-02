@@ -69,6 +69,6 @@ Not started on this yet. Identified versions are:
 
 # Vinaya
 **Bhikkhu Patimokkha from Bhikkhu Nyanadassana**. 
-Up and running on SC - last version submitted march 2014 but not yet on the site.
+Done and sent to SC - last version submitted march 2014 but not yet on the site.
 
 Not started on other parts of the Vinaya yet - also not looked at available translations.
