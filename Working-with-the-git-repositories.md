@@ -1,0 +1,62 @@
+Two repositories are used, the suttacentral repository and the suttacentral data repository, these instructions assume that the suttacentral folder is located at `~/suttacentral` and the data repository must be located in the `data` subfolder of that folder.
+
+First of all, know what branch you are working on. Normally this will be master, but it could be another branch, if it is another branch replace 'master' with the branch name. To change branches use 
+```sh
+git checkout master
+```
+This must be done separately in the sc and data repositories (if needed). 
+
+## Pulling and pushing
+
+To get the latest code, templates, css, javascript, etc
+```sh
+cd ~/suttacentral
+git pull
+```
+
+To push your changes:
+```sh
+git push
+```
+
+To get the latest data (tables, texts etc)
+```sh
+cd ~/suttacentral/data
+git pull
+```
+
+To push your changes:
+```sh
+git push
+```
+
+You can do one liners like this:
+```sh
+cd ~/suttacentral && git pull && cd data && git pull && cd ..
+```
+
+## Dealing with merge conflicts
+If there are conflicts when you perform a pull, git will note that there are conflicts. Run `git gui` to see what is going on, if you install `meld` you will be able to get helpful three-way diffs. Using meld is a bit of an art, but basically you want the three columns to look the same (i.e. all three should have the correct content)
+If there are conflicts when you perform a push, git will complain and refuse to proceed. You will need to run `git pull` and resolve the conflicts, then run `git push` again.
+
+## Starting the server
+
+In the suttacentral folder, run
+```sh
+invoke server
+```
+It can be accessed in your browser at `http://localhost:8800`
+
+It is a good idea to test changes before pushing them, as if there is bad scss code you will get exceptions rather than pages.
+
+To deploy changes to staging, run:
+```sh
+invoke deploy.staging.quick
+```
+
+To production:
+```sh
+invoke deploy.production.quick
+```
+
+Remember any changes which break production, break the website, so be careful before running deploy.production.*,however merely pushing to git will never do any harm to the website, as the changes are not pulled to the server until `invoke deploy.*` is run.
