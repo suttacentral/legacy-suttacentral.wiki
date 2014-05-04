@@ -1,5 +1,8 @@
 # Install Python
 
+## A note about Python version.
+Currently SuttaCentral uses python3.3, however python3.4 may be used instead as the codebase is entirely compatible.
+
 ## Ubuntu
 
 ```sh
@@ -26,3 +29,6 @@ Install Homebrew... <http://mxcl.github.io/homebrew/>
 ```sh
 brew install python3
 ```
+
+## A note about Python3.4
+While SuttaCentral currently uses python3.3, the code will also work properly in python3.4, hence python3.4 can be used instead of python3.3
