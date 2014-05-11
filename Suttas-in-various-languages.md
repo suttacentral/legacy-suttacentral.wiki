@@ -1,5 +1,10 @@
 Here is a collection of various suttas in different languages. Please add resources as you find them.
 
+
+###English
+
+*Dhammasangani: http://wisdomlib.org/buddhism/book/dhammasangani/index.html
+
 ###Chinese
 
 * Translations into modern Chinese from Nikayas and Agamas: http://agama.buddhason.org/index.htm
