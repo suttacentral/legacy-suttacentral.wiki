@@ -1,29 +1,33 @@
+##Workflow
+
+To make changes to the website use the following basic flow.
+
+* `git pull` to obtain latest data from SuttaCentral remote server.
+* Make changes to local files in the ~/suttacentral Working Directory.
+* `git add .` to stage changes.
+* `git commit -m "Commit message"` to commit changes.
+* `git push` to send changes to SuttaCentral remote server.
+* `workon suttacentral` `invoke server` to start local server and test changes.
+* `invoke deploy.production.quick` to restart SuttaCentral remote server with changes.
+
+Details below.
+
 ##The basics of git
 
 from: http://rogerdudler.github.io/git-guide/
 
-###Workflow
-
-Your local repository consists of three "trees" maintained by git. The first one is your Working Directory which holds the actual files. The second one is the Index which acts as a staging area and finally the HEAD which points to the last commit you've made. To make changes to the website you need to use the following basic flow:
-
-* `git pull` to obtain latest data from SuttaCentral remote server.
-* Make changes to local files.
-* `git add` to add, or stage, changes to Index.
-* `git commit` to commit changes to the HEAD.
-* `git push` to send changes to SuttaCentral remote server.
-* `workon suttacentral` `invoke server` to start local server.
-* `invoke deploy.production.quick` to restart Suttacentral remote server with changes.
-
-Details below.
+Your local repository consists of three "trees" maintained by git. The first one is your Working Directory which holds the actual files. The second one is the Index which acts as a staging area and finally the HEAD which points to the last commit you've made. 
 
 
 ###Add & commit
 
-You can propose changes (add it to the Index) using
+You can stage (propose) changes (add it to the Index) using
 
 `git add <filename>`
 
-`git add *`
+for specific files, or to add the entire directory and any sub-directories use:
+
+`git add .`
 
 This is the first step in the basic git workflow. To actually commit these changes use
 
@@ -38,7 +42,6 @@ Your changes are now in the HEAD of your local working copy. To send those chang
 `git push origin master`
 
 Change master to whatever branch you want to push your changes to. 
-
 
 ##SuttaCentral repositories
 
@@ -81,7 +84,8 @@ cd ~/suttacentral && git pull && cd data && git pull && cd ..
 
 ## Dealing with merge conflicts
 
-If there are conflicts when you perform a pull, git will note that there are conflicts. Run `git gui` to see what is going on, if you install `meld` you will be able to get helpful three-way diffs. Using meld is a bit of an art, but basically you want the three columns to look the same (i.e. all three should have the correct content)
+If there are conflicts when you perform a pull, git will note that there are conflicts. Run `git gui` to see what is going on, if you install `meld` you will be able to get helpful three-way diffs. Using meld is a bit of an art, but basically you want the three columns to look the same (i.e. all three should have the correct content).
+
 If there are conflicts when you perform a push, git will complain and refuse to proceed. You will need to run `git pull` and resolve the conflicts, then run `git push` again.
 
 ## Starting a server on your local machine
