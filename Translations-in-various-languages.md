@@ -3,7 +3,7 @@ Here is a collection of various suttas in different languages. Please add resour
 
 ###English
 
-*Dhammasangani: http://wisdomlib.org/buddhism/book/dhammasangani/index.html
+* Dhammasangani: http://wisdomlib.org/buddhism/book/dhammasangani/index.html
 
 ###Chinese
 
