@@ -1,3 +1,35 @@
+##The basics of git
+
+from: http://rogerdudler.github.io/git-guide/
+
+###Workflow
+your local repository consists of three "trees" maintained by git. the first one is your Working Directory which holds the actual files. the second one is the Index which acts as a staging area and finally the HEAD which points to the last commit you've made.
+
+###add & commit
+
+You can propose changes (add it to the Index) using
+
+`git add <filename>`
+
+`git add *`
+
+This is the first step in the basic git workflow. To actually commit these changes use
+
+`git commit -m "Commit message"`
+
+Now the file is committed to the HEAD, but not in your remote repository yet.
+
+###pushing changes
+
+Your changes are now in the HEAD of your local working copy. To send those changes to your remote repository, execute 
+
+`git push origin master`
+
+Change master to whatever branch you want to push your changes to. 
+
+
+##SuttaCentral repositories
+
 Two repositories are used, the suttacentral repository and the suttacentral data repository, these instructions assume that the suttacentral folder is located at `~/suttacentral` and the data repository must be located in the `data` subfolder of that folder.
 
 First of all, know what branch you are working on. Normally this will be master, but it could be another branch, if it is another branch replace 'master' with the branch name. To change branches use 
