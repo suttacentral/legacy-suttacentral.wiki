@@ -2,6 +2,13 @@ A glyph is an element of writing: an individual mark on a written medium that co
 
 As of 13/5/2014, the glyphs used in the SC database, excluding Chinese and Korean, are:
 
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
+
 **Glyph**	|	**Frequency**
 !	|	35894
 "	|	3127167
