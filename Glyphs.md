@@ -12,10 +12,7 @@ Miscellaneous (mostly in the Bibliography): à, ä, é, è, ö, ø, ō, š, Ş, 
 
 Ā ā Ī ī Ū ū Ṛ ṛ ṝ Ḷ ḷ ḹ Ṅ ṅ Ṭ ṭ Ḍ ḍ Ṇ ṇ Ṣ Ś ś ṣ ṃ Ṃ Ṁ ṁ Ḥ ḥ Ñ ñ à ä é è ö ø ō š Ş ü ź
 
-
 ***
-
-_NOTE: the above list is seriously out of date, as we now have Vietnamese texts, as well as Korean and Burmese. We will soon be adding Thai, Devanagari, and Sinhala also._
 
 Reference:
 
