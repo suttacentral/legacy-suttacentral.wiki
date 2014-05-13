@@ -10,6 +10,7 @@ As of 13/5/2014, the glyphs used in the SC database, excluding Chinese and Korea
 
 
 **Glyph**	|	**Frequency**
+------------- |-------------
 !	|	35894
 "	|	3127167
 #	|	39674
