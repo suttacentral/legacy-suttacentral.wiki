@@ -90,10 +90,10 @@ Alice, a German woman, is interested in the various suttas of the Digha Nikaya. 
 4. The localised view uses the localised division Jinja template and collates the necessary information from the In Memory Model, the Textual Information Model and the Localisation API.
 5. For each piece of text that could possibly be translated, the view consults first the Textual Information Model, then the localisation API and finally if no translation exists, the untranslated text from the In Memory Model.
 6. The view uses the information collated and displays the page with the following displayed in German: 
-* Column headers such as 'Identifier' and 'Vol/Page'.
-* Collection name in table caption.
-* Division name in table caption.
-* Vagga names.
-* Vagga descriptions.
-* Sutta Names.
-* Sutta Descriptions.
+    * Column headers such as 'Identifier' and 'Vol/Page'.
+    * Collection name in table caption.
+    * Division name in table caption.
+    * Vagga names.
+    * Vagga descriptions.
+    * Sutta Names.
+    * Sutta Descriptions.
