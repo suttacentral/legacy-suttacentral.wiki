@@ -58,3 +58,48 @@ Let us walk through this:
 4. For each name element there is either some text within the element or an in-tim attribute with the value 'True'.
 
 5. If the in-tim attribute exists, the Textual Information Model has the name (such as “The Fruits of the Holy Life” for the sutta with a UID of dn2.)
+
+6. If the in-tim attribute does not exist, it is required that the name element contains text for the translation of the name. In our example, dn1 is given a name in English, but no actual text exists, thus the TIM knows nothing about it.
+
+7. A name element could include both an in-tim attribute and the text itself. This would only be useful if a translator needs existing translations to work from. In that case no one would know that dn2 has a text with the name “The Fruits of the Holy Life”.
+
+With this file structure, the names of the XML localisation files are irrelevant to the code that parses  them. The parser can simply take a directory full of XML files, read them in one by one and figure out where they belong in the data store.
+
+# 4 Importing to the Data Store
+
+Having chosen XML for the localisation source file format, we now need to look at how to provide that information to other parts of Sutta Central. The localisation API allows us to retrieve the data provided by the source files without client code needing to know anything about the format of these files, or how the data is made available in a timely fashion. 
+The data store is required for read access to the localisation data. It will be accessed many times for each individual page view when the page is localised. Bhante Nandiya did look at a 'No-SQL' option – Elastic Search – but possibly it would not handle the volume of traffic we might expect.
+SQLite is used in a couple of places already – the dictionary and search modules – but it is important to recognise that these data stores exist mainly to avoid using too much RAM and are built from scratch via the invoke command line tool. The localisation API need not expose anything relating to SQL and the source file format is independent of how we make the data available to the API. 
+The importing process may work like this:
+
+1. Drop old SQLite localisation database and create a new one.
+2. Get the source file directory.
+3. Parse each XML file. 
+4. For any new type attribute in each file create a new table with that name (for example, a table called NAME.)
+5. For each name element, check if the in-tim attribute exists.
+6. If so, ignore the tag.
+7. If it does not exist, get the uid attribute and text of the element and write it to the table.
+
+The parsing of source files could be done either with the DOM or SAX parser. The former is simple to use but reads all data into a memory structure temporarily.  The SAX parser will deal with very large files using very little memory, but is more difficult to implement. Some sample SAX code in Python is available if desired.
+
+# 5 Use Cases
+
+The following Use-Cases describe the interaction of a user with Sutta Central. In particular they show how the localisation architecture supports this interaction.
+
+## 5.1 A Visitor Views the English Digha Nikaya Division Page
+
+Alice, a German woman, is interested in the various suttas of the Digha Nikaya. She would like to see what suttas are available in her mother tongue.
+
+1. Alice types this URL into a browser: `http://de.suttacentral.net/dn`
+2. The controller script (show.py) determines that the page requested is the Digha Nikaya division view localised in the German Language.
+3. The controller script instantiates a localised view object.
+4. The localised view uses the localised division Jinja template and collates the necessary information from the In Memory Model, the Textual Information Model and the Localisation API.
+5. For each piece of text that could possibly be translated, the view consults first the Textual Information Model, then the localisation API and finally if no translation exists, the untranslated text from the In Memory Model.
+6. The view uses the information collated and displays the page with the following displayed in German: 
+* Column headers such as 'Identifier' and 'Vol/Page'.
+* Collection name in table caption.
+* Division name in table caption.
+* Vagga names.
+* Vagga descriptions.
+* Sutta Names.
+* Sutta Descriptions.
