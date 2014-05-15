@@ -6,9 +6,7 @@ This document describes the design for a Python module for internationalisation 
 
 # 2 Localisation Architecture
 
-The diagram below shows the various components and data flows needed to implement the localalisation changes to Sutta Central. Here I will describe each component separately.
-
-
+The diagram below (To Be Added) shows the various components and data flows needed to implement the localisation changes to Sutta Central. Here I will describe each component separately.
 
 ## 2.1 Localisation Source Files
 
