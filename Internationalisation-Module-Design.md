@@ -49,18 +49,12 @@ One issue that is central to internationalisation is how to store the localisati
 
 Let us walk through this:
 
-1. The root tag is named localisation and contains two attributes. The language-code attribute indicates that we are looking at a translation into English. The type attribute indicates what kind of information we are translating. At this point we have looked at translating the names of things and their descriptions. If this is the case, name is one type, description another.
-
+1. The root tag is named `localisation` and contains two attributes. The `language-code` attribute indicates that we are looking at a translation into English. The `type` attribute indicates what kind of information we are translating. At this point we have looked at translating the names of things and their descriptions. If this is the case, name is one type, description another.
 2. As the type is 'name', we now look for child elements of the localisation element that are named name. Other elements are ignored.
-
 3. For each name element, there is a uid attribute. This is required.
-
 4. For each name element there is either some text within the element or an in-tim attribute with the value 'True'.
-
 5. If the in-tim attribute exists, the Textual Information Model has the name (such as “The Fruits of the Holy Life” for the sutta with a UID of dn2.)
-
 6. If the in-tim attribute does not exist, it is required that the name element contains text for the translation of the name. In our example, dn1 is given a name in English, but no actual text exists, thus the TIM knows nothing about it.
-
 7. A name element could include both an in-tim attribute and the text itself. This would only be useful if a translator needs existing translations to work from. In that case no one would know that dn2 has a text with the name “The Fruits of the Holy Life”.
 
 With this file structure, the names of the XML localisation files are irrelevant to the code that parses  them. The parser can simply take a directory full of XML files, read them in one by one and figure out where they belong in the data store.
