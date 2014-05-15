@@ -97,3 +97,23 @@ Alice, a German woman, is interested in the various suttas of the Digha Nikaya. 
     * Vagga descriptions.
     * Sutta Names.
     * Sutta Descriptions.
+
+## 5.2 A Translator Updates the Digha Nikaya Names
+
+Bob, a Russian man, is part of a team working to translate the various texts on Sutta Central into the Russian language. The team has already added the names and descriptions of half the suttas in the Digha Nikaya to the Sutta Central website. Bob wishes to translate the names of the remaining suttas.
+
+1. Bob visits `http://suttacentral.net/localisation/`
+2. He is presented with a table with the column being the type of information to translate and each row a different language. There is also an option to add translations for languages with no existing data, but Bob is not interested in that.
+3. Bob clicks the link ru_names.xml in the names column and Russian row.
+4. The browser prompts Bob to download the file and he saves it to his laptop hard drive.
+5. Bob opens the file and sees that a number of texts are now marked in-tim.
+6. Bob emails his friend Carl. Carl tells him that yes, there are several new translations of Digha Nikaya suttas in Russian. The Textual Information Model now knows about this.
+7. Bob sees that there are only a few missing names now. 
+8. Again he visits the localisation page and now downloads en_names.xml
+9. Bob sees many names with both  in-tim and the English names 
+10. He now translates each missing Russian name from the English equivalent.
+11. Bob circulates the new translations for comments and finally emails the updated ru_names.xml file to the Sutta Central administrator.
+12. The administrator replaces the existing Russian localisation file with the new one from Bob and commits it to GIT.
+13. The administrator runs the appropriate invoke command and the data is committed to the data store.
+14. Bob views the page `http://ru.suttacentral.net/dn` and is satisfied with the results.
+
