@@ -40,12 +40,12 @@ Translators may vary in their technical ability. The translator's resource provi
 
 One issue that is central to internationalisation is how to store the localisations in each language. XML is one option:
 
-`
+```xml
 <localisation language-code='en' type='name'>
     <name uid='dn1'>The Supreme Net</name>
     <name uid='dn2' in-tim='True'/>
 </localisation>
-`
+```
 
 Let us walk through this:
 
