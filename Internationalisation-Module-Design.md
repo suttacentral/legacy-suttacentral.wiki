@@ -8,6 +8,8 @@ This document describes the design for a Python module for internationalisation 
 
 The diagram below shows the various components and data flows needed to implement the localalisation changes to Sutta Central. Here I will describe each component separately.
 
+
+
 ## 2.1 Localisation Source Files
 
 A repository of source files containing the translations compiled from various sources. The files are to be editable by non-technical people wishing to add and edit localisation data. These files shall exist in the git repository.
