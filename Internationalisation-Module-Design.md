@@ -49,7 +49,7 @@ One issue that is central to internationalisation is how to store the localisati
 
 Let us walk through this:
 
-1. The root tag is named `localisation` and contains two attributes. The `language-code` attribute indicates that we are looking at a translation into English. The `type` attribute indicates what kind of information we are translating. At this point we have looked at translating the names of things and their descriptions. If this is the case, name is one type, description another.
+1. The root tag is named localisation and contains two attributes. The language-code attribute indicates that we are looking at a translation into English. The type attribute indicates what kind of information we are translating. At this point we have looked at translating the names of things and their descriptions. If this is the case, name is one type, description another.
 2. As the type is 'name', we now look for child elements of the localisation element that are named name. Other elements are ignored.
 3. For each name element, there is a uid attribute. This is required.
 4. For each name element there is either some text within the element or an in-tim attribute with the value 'True'.
