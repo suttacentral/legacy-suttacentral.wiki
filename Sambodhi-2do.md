@@ -1,6 +1,8 @@
 # Assemble information
 
-Get emails, names, places, skills, working on what, done what
+* Get emails, names, places, skills, working on what, done what
+
+* Research what else is available
 
 # Contact everyone
 
