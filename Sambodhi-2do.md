@@ -2,6 +2,12 @@
 
 Get emails, names, places, skills, working on what, done what
 
+* Here is a list
+
+* and aah
+
+* and again
+
 # Contact everyone
 
 Send an email to everyone letting them know what we're doing and asking for feedback or whatever.
