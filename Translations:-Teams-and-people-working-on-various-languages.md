@@ -21,8 +21,8 @@
     *   Heshan Karunaratne (managment, support)  heshan@hsenid.com
     *   Pulasthi Priyan (SEO)  pulasthi@hsenid.lk
     *   Manujit (Android app) manujith@hsenid.lk
-*   Mettavihari (texts, advice) bhikkhu.mettavihari@gmail.com
-*   Nyanatusita (advice) nyanatusita@gmail.com
+*   Venerable Mettavihari (texts, advice) bhikkhu.mettavihari@gmail.com
+*   Venerable Nyanatusita (advice) nyanatusita@gmail.com
 *   aathaapi.org (consultation) aathaapi@yahoo.ca
 
 ##Myanmar 
@@ -66,12 +66,12 @@
 *   Paul Hackett <ph2046@columbia.edu> [AIBS](http://www.aibs.columbia.edu/databases/)
 
 ##Korean 
-*   Khemacara khemacarakorea@gmail.com
+*   Venerable Khemacara khemacarakorea@gmail.com
 
 ##English 
 *   Bhikkhu Bodhi (translations) venbodhi@gmail.com
 *   Anandajoti Bhikkhu anandajoti@gmail.com
-*   Analayo (translations) sl.analayo@gmail.com
+*   Venerable Analayo (translations) sl.analayo@gmail.com
 
 ##Norwegian 
 *   ???
@@ -89,3 +89,5 @@
 ##Arabic 
 
 ##Swahili
+
+##Urdu
