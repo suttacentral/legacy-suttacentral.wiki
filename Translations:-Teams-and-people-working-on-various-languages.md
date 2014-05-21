@@ -4,7 +4,7 @@
     *   HR: Shikha Panjwani <shikha.panjwani@hitechbpo.com>
 *   Ravichander (Pali, Sanskrit, Hindi, Tamil) ravichander.r@gmail.com
 *   Anand (Hindi typing) rakesh singh rk.1300@gmail.com
-*   KTS Sarao (advice) ktssarao@hotmail.com
+*   Professor KTS Sarao (advice) ktssarao@hotmail.com
 
 ##Tamil 
 *   Ravichander ravichander.r@gmail.com
@@ -14,7 +14,7 @@
 *   Tai (Programming, Vietnamese) tangvinhtai@hotmail.com
 *   Binh Anson (Texts, advice)  budsas@gmail.com
 *   Gia Hieu (Advice, support) giahieu@hotmail.com
-*   Indacanda (translations)
+*   Venerable Indacanda (translations)
 
 ##Sri Lanka 
 *   hSenid Business Solutions www.hSenidbiz.com
