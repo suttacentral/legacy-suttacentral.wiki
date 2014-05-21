@@ -7,7 +7,7 @@
 *   KTS Sarao (advice) ktssarao@hotmail.com
 
 ##Tamil 
-*   Ravichander
+*   Ravichander ravichander.r@gmail.com
 *   Tamil Buddhist Society, Mr. Ravikumar tamilbuhi@gmail.com
 
 ##Vietnam 
@@ -42,7 +42,7 @@
 *   ??
 
 ##Polish 
-*    Piotr Marcinow marcinoow@gmail.com
+*   Piotr Marcinow marcinoow@gmail.com
 
 ##German 
 *   Vimala margaretha.dejonge@gmail.com
