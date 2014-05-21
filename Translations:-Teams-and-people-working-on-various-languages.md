@@ -23,6 +23,7 @@
     *   Manujit (Android app) manujith@hsenid.lk
 *   Venerable Mettavihari (texts, advice) bhikkhu.mettavihari@gmail.com
 *   Venerable Nyanatusita (advice) nyanatusita@gmail.com
+*   Vincent Halahakone halahakone@gmail.com
 *   aathaapi.org (consultation) aathaapi@yahoo.ca
 
 ##Myanmar 
