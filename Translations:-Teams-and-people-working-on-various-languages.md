@@ -16,7 +16,7 @@
 *   Gia Hieu (Advice, support) giahieu@hotmail.com
 *   Venerable Indacanda (translations)
 
-##Sinhila
+##Sinhala
 *   hSenid Business Solutions www.hSenidbiz.com
     *   Heshan Karunaratne (managment, support)  heshan@hsenid.com
     *   Pulasthi Priyan (SEO)  pulasthi@hsenid.lk
