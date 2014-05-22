@@ -10,13 +10,13 @@
 *   Ravichander ravichander.r@gmail.com
 *   Tamil Buddhist Society, Mr. Ravikumar tamilbuhi@gmail.com
 
-##Vietnam 
+##Vietnamese
 *   Tai (Programming, Vietnamese) tangvinhtai@hotmail.com
 *   Binh Anson (Texts, advice)  budsas@gmail.com
 *   Gia Hieu (Advice, support) giahieu@hotmail.com
 *   Venerable Indacanda (translations)
 
-##Sri Lanka 
+##Sinhila
 *   hSenid Business Solutions www.hSenidbiz.com
     *   Heshan Karunaratne (managment, support)  heshan@hsenid.com
     *   Pulasthi Priyan (SEO)  pulasthi@hsenid.lk
@@ -26,7 +26,7 @@
 *   Vincent Halahakone halahakone@gmail.com
 *   aathaapi.org (consultation) aathaapi@yahoo.ca
 
-##Myanmar 
+##Burmese
 *   John Nishinaga (markup) 
 *   Nathan M Win (Burmese texts) naymwin12@gmail.com
 
@@ -75,7 +75,7 @@
 *   Venerable Analayo (translations) sl.analayo@gmail.com
 
 ##Norwegian 
-*   ???
+*   Kåre A. Lie alberlie@online.no
 
 ##Hungarian 
 *   Farkas Pál hhamso@gmail.com http://www.tkbf.hu/oktatas/oktatok/farkas-pal
