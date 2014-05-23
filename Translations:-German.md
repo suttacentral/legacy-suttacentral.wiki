@@ -3,9 +3,11 @@ Beyerlein has the copyrights to many works, which we have obtained and everythin
 ***
 
 # Dīgha Nikāya
-**Franke, Rudolf Otto** - in Auswahl übers. Göttingen: Vandenhoeck & Ruprecht; Leipzig: J. C. Hinrichs, 1913: digitized version on https://archive.org/details/dighanikayadasbu00franuoft – Only 16 suttas. Best translation we have at present and Vimala is working on the coding for SC.
+**Franke, Rudolf Otto** - in Auswahl übers. Göttingen: Vandenhoeck & Ruprecht; Leipzig: J. C. Hinrichs, 1913: digitized version on https://archive.org/details/dighanikayadasbu00franuoft – Only 13 suttas. Best translation we have at present.
 
-Others:
+Current Status: Vimala is finished coding - gone to Maria Backes for proofreading (OCR version is not very acurate)
+
+Other available translations:
 * Dr. Dahlke – partly translated – Neu Buddhistischen Verlag, 1920 – only in book form.
 * Karl Neumann, partly reworked by Beyerlein Verlag. According to our sources a fairly poor translations and much of his own interpretations. 
 * Kurt Schmidt – Octopus Verlag? Cannot find this translation, only a reference in wikipedia.
@@ -24,13 +26,15 @@ Others:
 
 # Saṃyutta Nikāya
 Beyerlein put the existing translations together into one volume: **Samyutta 1-21 transl. by Geiger, 22-34 by Ven Ñanaponika, the rest by Dr Hecker.** 
-Up and running on SC - last version submitted feb 2014 but not yet on the site.
+
+Current Status: Version of Jan 2014 is running on SC - last version submitted May 2014.
 
 ***
 
 # Aṅguttara Nikāya
 **Ven Ñanatiloka, reworked by Ven Ñanaponika**, Beyerlein. 
-Up and running on SC - last version submitted feb 2014 but not yet on the site.
+
+Current Status: Version of Jan 2014 is running on SC - last version submitted May 2014.
 
 ***
 
@@ -69,6 +73,6 @@ Not started on this yet. Identified versions are:
 
 # Vinaya
 **Bhikkhu Patimokkha from Bhikkhu Nyanadassana**. 
-Done and sent to SC - last version submitted march 2014 but not yet on the site.
+Current Status: Done and sent to SC - last version submitted May 2014.
 
 Not started on other parts of the Vinaya yet - also not looked at available translations.
