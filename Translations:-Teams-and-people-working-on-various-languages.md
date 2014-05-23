@@ -83,7 +83,7 @@
 
 ##Italian 
 
-##Portugese 
+##Portuguese
 
 ##Russian 
 *   ? http://dhamma.ru/canon/index.html
