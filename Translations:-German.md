@@ -17,7 +17,9 @@ Other available translations:
 # Majjhima Nikāya
 **Kay Zimwinkel or Ajahn Mettiko Bhikkhu** – Jhana Verlag (Buddha Haus/ Ayya Khema) and Ajahn Mettiko have given us permission to use their translation - still waiting for the digital source to be sent to us. According to our sources the best available translation, also based on Bhikkhu Bodhi's translations.
 
-Others:
+Current Status: Waiting for digital source file - Maria Backes to speak with Ajahn Mettiko at the end of May 2014.
+
+Other available translations:
 * Karl Neumann – (Beyerlein) according to Wikipedia as well as palikanon.de a fairly bad translation.
 * Kurt Schmidt (partly) – on http://majjhima.wikidot.com – Leimen: Kristkeitz, Werner 2003. – Only partly translated. According to palikanon.de a lot of his own interpretation as opposed to actual translations.
 * Dr. Dahlke – partly translated – Neu Buddhistischen Verlag, 1920 – only in book form.
