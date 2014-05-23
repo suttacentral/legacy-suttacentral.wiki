@@ -86,6 +86,7 @@
 ##Portugese 
 
 ##Russian 
+*   ? http://dhamma.ru/canon/index.html
 
 ##Arabic 
 
