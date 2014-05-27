@@ -27,19 +27,21 @@
 *   aathaapi.org (consultation) aathaapi@yahoo.ca
 
 ##Burmese
-*   John Nishinaga (markup) 
+*   John Nishinaga (markup) (currently unavailable)
 *   Nathan M Win (Burmese texts) naymwin12@gmail.com
+*   Ashin Thitzana <athitzana@gmail.com> (Recommended by dv le <dvle55@yahoo.com>. Ashin Thitzana is a senior Burmese monk and expert in Pali, who when asked if he would help with SuttaCentral, said, "Please feel free to give my email as it is a very worthwhile project for the benefit of many.")
 
 ##Thai 
-*   Dheerayupa (advice, support) dheerayupa@hotmail.com
-*   Mahacula ??
-*   IT helper ??
+*   Dheerayupa (Thai team project manager) dheerayupa@hotmail.com
+*   Shisanu Pooh <shisanu@hotmail.com> (Head programmer for Thai texts). There are possibly a few other supporters, please check.
 
 ##Cambodian 
-*   ??
+*   I have had contact with some Cambodian Buddhists in Perth, who supplied me with a scanned copy of the Pali canon in Cambodian. I am seeing if I can get in touch with her. Otherwise, what we really need is to organize typing in the Pali canon. We could contract either an individual or firm in Cambodia to do this. I could also approach the Buddhist Library in Sydney for this. They do a lot of charity work in Cambodia.
 
 ##Indonesian 
-*   ??
+*   Hendrick Tanuwidjaja <hengki.hendrick@gmail.com>
+*   tante_zoen@yahoo.com  (https://www.facebook.com/Ekottara.Agama.Indonesia)
+*   I have had extensive conversations with Hendrick about the Indonesian translations. There are a number of teams working on projects in Indonesian. 
 
 ##Polish 
 *   Piotr Marcinow marcinoow@gmail.com
