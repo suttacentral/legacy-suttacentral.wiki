@@ -69,12 +69,16 @@
 *   Paul Hackett <ph2046@columbia.edu> [AIBS](http://www.aibs.columbia.edu/databases/)
 
 ##Korean 
-*   Venerable Khemacara khemacarakorea@gmail.com
+*   Venerable Khemacara khemacarakorea@gmail.com (supplied 30 Korean translations for SC. Knows of people working on full translations)
 
 ##English 
 *   Bhikkhu Bodhi (translations) venbodhi@gmail.com
 *   Anandajoti Bhikkhu anandajoti@gmail.com
 *   Venerable Analayo (translations) sl.analayo@gmail.com
+*   Samaneri Dhammadinna <dhammadinnaa@gmail.com> (upayika translation)
+*   Nibbida Bhikkhuni <groovymango21@gmail.com> (Thera-therigatha)
+*   Eric Goodell <egoodell@gmail.com> (working on English translation of Dharmagupta Vinaya, has offered to help SC)
+*   Heng Ching Shi 釋恆清 <hcshih@ntu.edu.tw> (senior Taiwanese bhikkhuni, head of above project.)
 
 ##Norwegian 
 *   Kåre A. Lie alberlie@online.no
@@ -82,6 +86,9 @@
 ##Hungarian 
 *   Farkas Pál hhamso@gmail.com http://www.tkbf.hu/oktatas/oktatok/farkas-pal
 *   Tibor Körtvélyesi kortetibor@gmail.com  http://www.tkbf.hu/oktatas/oktatok/kortvelyesi-tibor http://dhammadipa.hu/en/node/89
+
+##Chinese
+*   There is a recent release of the full translation of the Pali canon in modern Chinese translation. This is included on the recent CBETA release (2014). I am in contact with the CBETA people at Dharma Drum Mountain, esp. Dhammadinna. 
 
 ##Italian 
 
