@@ -213,7 +213,7 @@ recent findings from comparative study of Paali texts
 
 ###Work by Bhikkhu Sujaato
 recent findings from comparative Paali Nikaaya - Chinese Aagama studies
-(http://sites.google.com/site/santipada/bhantesujato%27swork)
+(http://santipada.org)
 
 ###Work by Charles Muller
 Resources for East Asian Language and Thought
