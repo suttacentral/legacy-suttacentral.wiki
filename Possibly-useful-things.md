@@ -4,6 +4,8 @@ Random bits of software, information, websites, and other things that might come
 
 * **[Zopfli Compression](https://code.google.com/p/zopfli/).** Used by Google for their fonts. Around 10% more efficient than gzip. Open source. UPDATE: As of 27/5/2014 used for SC's fonts.
 
+* **[Github Wikifier](https://github.com/hybridgroup/GitHub-Wikifier/wiki/1.-About)** Enables structured Tables of Contents in Github wiki.
+
 
 ## Texts on the web
 
