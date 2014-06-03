@@ -1,12 +1,15 @@
 ##Workflow
 
-To make changes to the website use the following basic flow.
+To make changes to the website use the following basic flow. The following operations must be performed separately in ~/suttacentral and in ~/suttacentral/data as appropriate.
 
 * `git pull` to obtain latest data from SuttaCentral remote server.
-* Make changes to local files in the ~/suttacentral Working Directory.
+* Make changes to local files in the ~/suttacentral and/or ~/suttacentral/data Working Directory.
 * `git add .` to stage changes.
 * `git commit -m "Commit message"` to commit changes.
 * `git push` to send changes to SuttaCentral remote server.
+
+The following should be in a separate terminal in ~/suttacentral.
+
 * `workon suttacentral` `invoke server` to start local server and test changes.
 * `invoke deploy.production.quick` to restart SuttaCentral remote server with changes.
 
