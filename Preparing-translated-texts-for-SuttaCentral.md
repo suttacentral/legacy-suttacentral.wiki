@@ -53,6 +53,34 @@ In addition to using the tags, maintain a separate list of all the tags you use.
     wp    Paragraph number in the Wisdom Publications edition.
     rp    Section number in the Random Person edition.
 
+### Technical details for reference tags markup
+
+A new paragraph number class has to be registered in three files:
+ 
+* css/utf8.css
+* css/text/paragraph-num.scss (Once or twice if you want custom color/position)
+* js/sc_init.js (twice: One for the class: title pair, another above that in the big css selector called marginClasses).
+
+We'd like to do a more unified scheme where the details are defined only once (presumably in JSON) but that's how it works at the moment.
+
+The 'canonical' way of markup for paragraph numbers is this:
+
+`<a class="bps" id="bps1"></a>`
+
+A little bit of magic happens where the content of "id" has the class name stripped off (so it becomes just 1) and used as the text value, then you use the css `:before` for the prefix:
+
+`<a class="bps" id="bps1">1</a>`
+
+If the magic can't happen because the id does not start with the class, eg:
+
+`<a class="pnum" id="BPS1"></a>`
+
+Then it will use the id as-is for the text content:
+
+`<a class="pnum" id="BPS1">BPS1</a>`
+
+It will also automatically insert a title tag, if an entry is found in sc_init.js, in the list of class names to titles mapping. This saves needing to duplicate the title tag and means the title is only defined once.
+
 ## Niceties
 
 Texts in SuttaCentral are distinguished by attention to detail in all matters of presentation. Take the time and care to ensure that the texts you are working on meet our standard. 
