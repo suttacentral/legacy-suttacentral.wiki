@@ -22,8 +22,8 @@ Rather than address these issues piecemeal, we have gone back to the drawing bra
 
 * **The sidebar** has been completely rebuilt. We started by looking at how various apps that handle complex documents present their Tables of Contents and similar. Across such things as pdf readers, ebook readers, word processors, default Android apps, even file browsers, there are two consistent features in how such things are presented:
 
- -- They are in a pane on the left;
- -- Their display is controlled by the user; usually off by default.
+ - They are in a pane on the left;
+ - Their display is controlled by the user; usually off by default.
 
 We settled on a side tab, with fixed position so that it is always available even in long documents. This gives us the flexibility to include all that we need in a beautiful, intuitive, touch-friendly interface, and it allows us the flexibility to expand in the future. 
 
