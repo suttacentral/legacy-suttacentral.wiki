@@ -29,9 +29,9 @@ Rather than address these issues piecemeal, we have gone back to the drawing bra
 
 * **The header** is one of the hardest UI elements to get right. It has been made slimmer and simpler, but the active areas are larger. In fact almost all the header area is now taken up with three kinds of active fields: the main title, which, as before, takes you to the Home page; the menu; and the search. Each of these fields has been carefully optimized for display on any screen size.
 
-Rather than the old drop-down menu, we have implemented a large panel which gives access to the entire corpus at once. This panel will reflow to optimal form on any device. 
+  Rather than the old drop-down menu, we have implemented a large panel which gives access to the entire corpus at once. This panel will reflow to optimal form on any device. 
 
-Search is much the same, but simplified. We have removed the term "Search" from the field; search is one of the most ubiquitous technologies on the web, and most modern search engines (Google, Yahoo, Bing, Youtube, Facebook...) omit this, assuming no doubt that users know what to do. At narrow screen sizes the search field disappears leaving just the magnifying glass icon, as is standard on mobiles, to be revealed by a click or tap.
+  Search is much the same, but simplified. We have removed the term "Search" from the field; search is one of the most ubiquitous technologies on the web, and most modern search engines (Google, Yahoo, Bing, Youtube, Facebook...) omit this, assuming no doubt that users know what to do. At narrow screen sizes the search field disappears leaving just the magnifying glass icon, as is standard on mobiles, to be revealed by a click or tap.
 
 * **The tables** have not be subject to the same kind of complete redesign, but they have been tweaked in some respects (the cite button, for example, is now on the left, making it easier to reflow the page). More significant, they have been made adaptive for mobiles, with narrower padding and the removal at small sizes of the Vol/Page column. (This will still be available for mobile users if they view the page in landscape mode.) The "Identifier" has been renamed "ID", to save horizontal space.
 
