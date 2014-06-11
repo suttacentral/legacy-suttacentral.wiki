@@ -25,7 +25,7 @@ Rather than address these issues piecemeal, we have gone back to the drawing bra
  - They are in a pane on the left;
  - Their display is controlled by the user; usually off by default.
 
-We settled on a side tab, with fixed position so that it is always available even in long documents. This gives us the flexibility to include all that we need in a beautiful, intuitive, touch-friendly interface, and it allows us the flexibility to expand in the future. 
+    We settled on a side tab, with fixed position so that it is always available even in long documents. This gives us the flexibility to include all that we need in a beautiful, intuitive, touch-friendly interface, and it allows us the flexibility to expand in the future. 
 
 * **The header** is one of the hardest UI elements to get right. It has been made slimmer and simpler, but the active areas are larger. In fact almost all the header area is now taken up with three kinds of active fields: the main title, which, as before, takes you to the Home page; the menu; and the search. Each of these fields has been carefully optimized for display on any screen size.
 
