@@ -35,4 +35,6 @@ Search is much the same, but simplified. We have removed the term "Search" from 
 
 * **The tables** have not be subject to the same kind of complete redesign, but they have been tweaked in some respects (the cite button, for example, is now on the left, making it easier to reflow the page). More significant, they have been made adaptive for mobiles, with narrower padding and the removal at small sizes of the Vol/Page column. (This will still be available for mobile users if they view the page in landscape mode.) The "Identifier" has been renamed "ID", to save horizontal space.
 
+* **The Home page** is almost incidentally made irrelevant by these changes, especially the menu. You get what is effectively the same as the Home page tables in the menu on every page. This frees up the Home page for whatever we want. For now, we supply basic information there. In the future, I imagine we could use this for displaying the languages to be selected for our international version; or possibly something like a "Sutta of the day" or the like.
+
 
