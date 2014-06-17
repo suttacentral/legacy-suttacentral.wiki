@@ -18,7 +18,7 @@ While the 2013 redesign of SuttaCentral took the variety of screens into account
 
 ## The fix
 
-Rather than address these issues piecemeal, we have gone back to the drawing brad and re-imagined how each of these elements should work best, using the possibilities of modern web technologies, and drawing on our growing familiarity with what works and what doesn't work on mobile and touch screens.
+Rather than address these issues piecemeal, we have gone back to the drawing board and re-imagined how each of these elements should work best, using the possibilities of modern web technologies, and drawing on our growing familiarity with what works and what doesn't work on mobile and touch screens.
 
 * **The sidebar** has been completely rebuilt. We started by looking at how various apps that handle complex documents present their Tables of Contents and similar. Across such things as pdf readers, ebook readers, word processors, default Android apps, even file browsers, there are two consistent features in how such things are presented:
 
