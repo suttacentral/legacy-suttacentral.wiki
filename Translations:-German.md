@@ -5,7 +5,11 @@ Beyerlein has the copyrights to many works, which we have obtained and everythin
 # Dīgha Nikāya
 **Franke, Rudolf Otto** - in Auswahl übers. Göttingen: Vandenhoeck & Ruprecht; Leipzig: J. C. Hinrichs, 1913: digitized version on https://archive.org/details/dighanikayadasbu00franuoft – Only 13 suttas. Best translation we have at present.
 
-Current Status: Vimala is finished coding - gone to Maria Backes for proofreading (OCR version is not very acurate)
+**Klaus Mylius** - DN 22 only
+
+Current Status:
+Vimala is finished coding - gone to Maria Backes for proofreading (OCR version is not very acurate). 
+Akincano suggested adding DN22 by Klaus Mylius - waiting for Akincano to scan this and send it to Vimala. Copyright is still to be looked at.
 
 Other available translations:
 * Dr. Dahlke – partly translated – Neu Buddhistischen Verlag, 1920 – only in book form.
@@ -17,7 +21,8 @@ Other available translations:
 # Majjhima Nikāya
 **Kay Zimwinkel or Ajahn Mettiko Bhikkhu** – Jhana Verlag (Buddha Haus/ Ayya Khema) and Ajahn Mettiko have given us permission to use their translation - still waiting for the digital source to be sent to us. According to our sources the best available translation, also based on Bhikkhu Bodhi's translations.
 
-Current Status: Waiting for digital source file - Maria Backes to speak with Ajahn Mettiko at the end of May 2014.
+Current Status:
+Waiting for digital source file. Publisher has sent Band 1 but not the other ones which were requested half June 2014.
 
 Other available translations:
 * Karl Neumann – (Beyerlein) according to Wikipedia as well as palikanon.de a fairly bad translation.
@@ -41,35 +46,70 @@ Current Status: Version of Jan 2014 is running on SC - last version submitted Ma
 ***
 
 # Khuddaka Nikāya
-Not started on this yet. Identified versions are:
-* Karl Seidenstücker – Khuddaka-Pātha on www.palikanon.de
 
-* Kurt Schmidt – Dhammapada on www.palikanon.de Verlag Christiani
-* Ekkehard Sass – Dhammapada on www.palikanon.de Santi Verlag
-* Dr. Dahlke – Dhammapada – Neu Buddhistischen Verlag, 1922 – only in book form.
+## Khuddaka-Pātha
+**Karl Seidenstücker** – on www.palikanon.de and on http://www.budd-ges.de/index.php/erneuerung
 
-* Fritz Schäfer – Udāna. Beyerlein 
-* Kurt Schmidt – Udāna
-* Karl  Seidenstücker – Udāna on www.palikanon.de
+Current Status: Vimala finished coding May 2014 - not yet sent to SC.
 
-* Hellmuth Hecker – Itivuttaka: Beyerlein (see pdf also)
-* Karl Seidenstücker – Itivattaka on www.palikanon.de 
+## Dhammapada
+* Kurt Schmidt – on www.palikanon.de Verlag Christiani
+* Ekkehard Sass – on www.palikanon.de Santi Verlag, Baden-Baden, 1995.
+* Dr. Dahlke – Neu Buddhistischen Verlag, 1922 – only in book form.
+* Rudolf Otto Franke – Jena Eugen Dietrichs 1923
+* Munish B. Schiekel- 1998
 
-* Nyanaponika Mahathera – Sutta-Nipāta, Beyerlein 
+Current Status: Not yet selected which version to use.
 
-* Hellmuth Hecker – Vimāna-Vathu: Beyerlein (see pdf also)
+## Udana
+**Karl  Seidenstücker** – on www.palikanon.de and on http://www.budd-ges.de/index.php/erneuerung
 
-* Hellmuth Hecker – Peta-Vathu: Beyerlein (see pdf also)
-* Wilhelm Stede – Peta-Vathu on www.palikanon.de 
+Current Status: Vimala finished coding May 2014 - not yet sent to SC.
 
-* Karl Neumann – Theragāthā and Therīgāthā on www.palikanon.de 
-* Ekkehard Sass – Theragāthā and Therīgāthā on Konstanzer Online Publikations-system, Universität Konstanz
-* Christine Schönwerth – Theragāthā on www.palikanon.de Verlag Altbuddhistische Gemeinde Utting 2004
+Other translations:
+* Fritz Schäfer – Beyerlein http://www.palikanon.com/khuddaka/udana/ud_0.htm
+* Kurt Schmidt
 
-* Julius Dutoit – Jātaka, Lotus Verlag Leipzig 1908 or Beyerlein on www.palikanon.de
-* See also 3xpdf from Beyerlein
+## Itivuttaka
+**Karl Seidenstücker** – on www.palikanon.de and on http://www.budd-ges.de/index.php/erneuerung
 
-* Nyanaponika Mahathera – Puggala Pannatti on www.palikanon.com
+Current Status: Vimala finished coding May 2014 - not yet sent to SC.
+
+Other translations:
+* Hellmuth Hecker – Beyerlein http://www.palikanon.com/khuddaka/it/it_einl.html
+
+## Sutta-Nipāta
+* Nyanaponika Mahathera – Beyerlein 
+
+Current Status: Not started yet.
+
+## Vimāna-Vathu
+* Hellmuth Hecker – Beyerlein
+
+Current Status: Not started yet.
+
+## Peta-Vathu
+* Hellmuth Hecker – Beyerlein (see pdf also) http://www.palikanon.com/khuddaka/pv/petavatthu.htm
+* Wilhelm Stede – on www.palikanon.de 
+
+Current Status: Not started yet.
+
+## Theragāthā and Therīgāthā
+* Karl Neumann – on www.palikanon.de 
+* Ekkehard Sass – on Konstanzer Online Publikations-system, Universität Konstanz
+* Christine Schönwerth – on www.palikanon.de Verlag Altbuddhistische Gemeinde Utting 2004
+
+Current Status: Not started yet.
+
+## Jātaka
+**Julius Dutoit** – Lotus Verlag Leipzig 1908 or Beyerlein on www.palikanon.de
+
+Current Status: Not started yet.
+
+## Milindhapañha: 
+* Nyanatiloka 
+
+Current Status: Not started yet.
 
 ***
 
