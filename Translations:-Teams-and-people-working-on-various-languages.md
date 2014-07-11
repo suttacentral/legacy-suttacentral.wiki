@@ -76,7 +76,7 @@
 *   Anandajoti Bhikkhu anandajoti@gmail.com
 *   Venerable Analayo (translations) sl.analayo@gmail.com
 *   Samaneri Dhammadinna <dhammadinnaa@gmail.com> (upayika translation)
-*   Nibbida Bhikkhuni <groovymango21@gmail.com> (Thera-therigatha)
+*   Jessica Walton (formerly Nibbida Bhikkuni) <groovymango21@gmail.com> (Thera-therigatha)
 *   Eric Goodell <egoodell@gmail.com> (working on English translation of Dharmagupta Vinaya, has offered to help SC)
 *   Heng Ching Shi 釋恆清 <hcshih@ntu.edu.tw> (senior Taiwanese bhikkhuni, head of above project.)
 
