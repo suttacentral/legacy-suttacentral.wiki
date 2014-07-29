@@ -1,15 +1,3 @@
-# SuttaCentral Wiki Home
-
-## Getting Started
-
-- [[1st Time Setup|Setup]]
-- [[Tasks & Commands|Tasks]]
-
-Also, feel free to join the
-[SuttaCentral discussion group](https://groups.google.com/forum/#!forum/suttacentral)
-and/or the
-[SuttaCentral development discussion group](https://groups.google.com/forum/#!forum/suttacentral-dev).
-
 ## Git Workflow
 - [Working with the git repositories](https://github.com/suttacentral/suttacentral/wiki/Git-repositories-and-how-to-work-with-them)
 - [[Branching]]
