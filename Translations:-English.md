@@ -1,3 +1,7 @@
+# English
+
+* Dhammasangani: http://wisdomlib.org/buddhism/book/dhammasangani/index.html 
+
 # To be updated
 
 * Analayo SA
