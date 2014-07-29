@@ -1,6 +1,4 @@
-## Git Workflow
-- [Working with the git repositories](https://github.com/suttacentral/suttacentral/wiki/Git-repositories-and-how-to-work-with-them)
-- [[Branching]]
+
 
 **...more TBD...**
 
