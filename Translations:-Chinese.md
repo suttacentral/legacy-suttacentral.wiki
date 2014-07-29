@@ -1,20 +1,6 @@
-Here is a collection of various suttas in different languages. Please add resources as you find them.
-
-
-###English
-
-* Dhammasangani: http://wisdomlib.org/buddhism/book/dhammasangani/index.html
-
 ###Chinese
 
 * Translations into modern Chinese from Nikayas and Agamas: http://agama.buddhason.org/index.htm
-
-###Thai
- 
-* Mahidol Budsir project: http://www.budsir.org/budsir-main.html
-* An edition with plain text, non-Unicode: http://www.learntripitaka.com/Tripitaka-Thai2.html
-* E-Tipitaka: http://etipitaka.com/
-* Tripitaka 91: http://www.tripitaka91.com/
 
 ###Various
 
