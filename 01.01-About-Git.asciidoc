@@ -37,6 +37,8 @@ Footnotes:
 
 (7) A way of storing or transmitting data in the form of differences between sequential data rather than complete files.
 
+01.01 About GitHub
+link:https://github.com/suttacentral/suttacentral/wiki/01.02-About-GitHub[01.01 About GitHub]
 
 References:
 
