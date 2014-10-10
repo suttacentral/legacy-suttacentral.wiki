@@ -12,6 +12,12 @@ Random bits of software, information, websites, and other things that might come
 
   - http://www.openannotation.org/usecases.html
 
+  - http://tsi.github.io/inlineDisqussions/ This implements using Disqus what I was thinking of for Discourse.
+
+  - http://annote.in/
+
+  - https://factlink.com/on-your-site
+
   - http://qz.com/about/annotations
 
   - http://stackoverflow.com/questions/19477494/per-paragraph-commenting-system
