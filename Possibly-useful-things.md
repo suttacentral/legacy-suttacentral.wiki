@@ -7,15 +7,15 @@ Random bits of software, information, websites, and other things that might come
 * **[Github Wikifier](https://github.com/hybridgroup/GitHub-Wikifier/wiki/1.-About)** Enables structured Tables of Contents in Github wiki.
 
 * **Web Annotations**
-  -http://qz.com/about/annotations
+  - http://qz.com/about/annotations
 
-  -http://stackoverflow.com/questions/19477494/per-paragraph-commenting-system
+  - http://stackoverflow.com/questions/19477494/per-paragraph-commenting-system
 
-  -http://premium.wpmudev.org/blog/how-to-have-paragraph-commenting-just-like-medium/
+  - http://premium.wpmudev.org/blog/how-to-have-paragraph-commenting-just-like-medium/
 
-  -https://medium.com/about/why-medium-notes-are-different-and-how-to-use-them-well-5972c72b18f2
-
-  -http://blog.livefyre.com/say-hello-to-sidenotes/
+  - https://medium.com/about/why-medium-notes-are-different-and-how-to-use-them-well-5972c72b18f2
+ 
+  - http://blog.livefyre.com/say-hello-to-sidenotes/
 
 ## Texts on the web
 
