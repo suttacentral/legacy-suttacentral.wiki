@@ -7,6 +7,11 @@ Random bits of software, information, websites, and other things that might come
 * **[Github Wikifier](https://github.com/hybridgroup/GitHub-Wikifier/wiki/1.-About)** Enables structured Tables of Contents in Github wiki.
 
 * **Web Annotations**
+
+  - http://www.w3.org/community/about/
+
+  - http://www.openannotation.org/usecases.html
+
   - http://qz.com/about/annotations
 
   - http://stackoverflow.com/questions/19477494/per-paragraph-commenting-system
