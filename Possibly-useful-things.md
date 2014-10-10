@@ -6,7 +6,12 @@ Random bits of software, information, websites, and other things that might come
 
 * **[Github Wikifier](https://github.com/hybridgroup/GitHub-Wikifier/wiki/1.-About)** Enables structured Tables of Contents in Github wiki.
 
-
+* **Web Annotations**
+  -http://qz.com/about/annotations
+  -http://stackoverflow.com/questions/19477494/per-paragraph-commenting-system
+  -http://premium.wpmudev.org/blog/how-to-have-paragraph-commenting-just-like-medium/
+  -https://medium.com/about/why-medium-notes-are-different-and-how-to-use-them-well-5972c72b18f2
+  -http://blog.livefyre.com/say-hello-to-sidenotes/
 ## Texts on the web
 
 * **[Sirimangalo.org](http://static.sirimangalo.org/pdf/).** Large collection of pdf files with various, mostly Pali, texts and translations. There are also useful things elsewhere on the site. Also, this is the first place I have seen anyone [rip things off of SuttaCentral](http://static.sirimangalo.org/pali/lookup/DN18.html)!
