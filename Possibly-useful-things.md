@@ -14,6 +14,10 @@ Random bits of software, information, websites, and other things that might come
 
   - http://tsi.github.io/inlineDisqussions/ This implements using Disqus what I was thinking of for Discourse.
 
+  - http://hypothes.is/
+
+  - http://fiddle.jshell.net/fotuzlab/Lwhu5/
+
   - http://annote.in/
 
   - https://factlink.com/on-your-site
