@@ -34,6 +34,14 @@ Random bits of software, information, websites, and other things that might come
 
   - http://www.quora.com/Are-there-any-online-comment-or-annotation-facilities-similar-to-Mediums-Notes-or-Google-Docs-Comments
 
+* Tools for NLP of Buddhist texts in Chinese and Pali
+
+  - http://ksanaforge.github.io/
+
+  - http://www.ksana.tw/
+
+  - http://ksanaforge.github.io/pncdemo/
+
 ## Texts on the web
 
 * **[Sirimangalo.org](http://static.sirimangalo.org/pdf/).** Large collection of pdf files with various, mostly Pali, texts and translations. There are also useful things elsewhere on the site. Also, this is the first place I have seen anyone [rip things off of SuttaCentral](http://static.sirimangalo.org/pali/lookup/DN18.html)!
