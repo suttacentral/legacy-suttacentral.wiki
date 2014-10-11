@@ -34,6 +34,10 @@ Random bits of software, information, websites, and other things that might come
 
   - http://www.quora.com/Are-there-any-online-comment-or-annotation-facilities-similar-to-Mediums-Notes-or-Google-Docs-Comments
 
+  - http://open.blogs.nytimes.com/2011/01/11/emphasis-update-and-source/?_php=true&_type=blogs&_r=0
+
+  - http://www.mediawiki.org/wiki/Extension:Purple_MediaWiki
+
 * Tools for NLP of Buddhist texts in Chinese and Pali
 
   - http://ksanaforge.github.io/
