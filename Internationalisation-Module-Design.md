@@ -119,3 +119,22 @@ Bob, a Russian man, is part of a team working to translate the various texts on 
 13. The administrator runs the appropriate invoke command and the data is committed to the data store.
 14. Bob views the page `http://ru.suttacentral.net/dn` and is satisfied with the results.
 
+#6 International Content
+
+There are three main categories of content for each of the target languages.
+
+ - Translated texts
+ - Site text (navigation, introduction, and so on)
+ - Descriptions (of suttas, collections, and so on)
+
+Of these, the first is ongoing. We hope to have the bulk of the available translated texts, in roughly 30 languages, available on SC by mid-2015. After that, it will be mainly maintenance. When the new translations are ready, we hope to gradually expand the base of translations and develop a whole new generation of translations.
+
+Regarding the site text, there is not all that much of it. It would probably be good to divide it up to basic/optional; things like the Help page are going to be used by very few people, we hope! We have contacts in pretty much all the relevant languages, so it would definitely be possible to seek volunteers to do this. 
+
+However, it may be better to pay for professional translation, simply because managing the volunteers is likely to take more time than it's worth. Going rate is something like 20c/word. So assume there is 1000 words (this is just a guess), it's $200/language. Times 30 languages is $6000. Not cheap, but maybe worth considering, at least for the basic stuff, then get volunteers to fill up the less critical things.
+
+Regarding descriptions, these can be sourced or created in various ways. It will be best to start with the low-hanging fruit and work on from there. Descriptions will be of most use to people who are new to the suttas; it is therefore much more important to cover the kinds of things that newbies will be interested in; practically this means DN and MN. Many of the existing sites in various languages have descriptions already, and in such cases it will usually not be too difficult to adapt these for SC. So the way to start will be to source as many descriptions as possible for DN and MN suttas from extant sites. The descriptions can be filled out by volunteers and so on. Ultimately it would be nice to have descriptions of every *thing* on the site, including vaggas, samyuttas, nipatas, and so on; basically every entity that is representable by a URL. This will, of course, never be fully achieved, but we just need to make a start.
+
+#7 UI
+
+Thought should be given to the best UI. A good example is Wikipedia. On first arrival you are presented with a full-screen splash page, with some common languages, basic data on them, a search box, etc. Once you've chosen your language you will then see that by default. You can always choose a new version or see the Expert view; this should probably be available in the footer, as it will be used rarely. A mockup of the splash page is available here: https://github.com/suttacentral/suttacentral/blob/master/design/SC_splash.html
