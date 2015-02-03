@@ -17,7 +17,7 @@ wget -qO - http://packages.elasticsearch.org/GPG-KEY-elasticsearch | sudo apt-ke
 
 Add the repository to the apt sources:
 ```sh
-echo "deb http://packages.elasticsearch.org/elasticsearch/1.3/debian stable main" | sudo tee /etc/apt/sources.list.d/elasticsearch.list
+echo "deb http://packages.elasticsearch.org/elasticsearch/1.4/debian stable main" | sudo tee /etc/apt/sources.list.d/elasticsearch.list
 ```
 
 Install elasticsearch
@@ -42,15 +42,18 @@ Sutta Central requires the ICU plugin for all the exotic languages.
 The rest of the settings can be left alone.
 
 If you want to further restrict memory use, open `/etc/default/elasticsearch`
-And set `ES_HEAP_SIZE=128m`
+And set `ES_HEAP_SIZE=256m`
+
+This will result in ES using 500mb of memory. Do not set ES_HEAP_SIZE to less than 256m as you may get OOM (out of memory errors)
 
 ## Install Plugins
-To install the icu plugin, run:
+To install the icu plugin and polish analysis plugin, run:
 ```sh
-sudo /usr/share/elasticsearch/bin/plugin -install elasticsearch/elasticsearch-analysis-icu/2.3.0
+sudo /usr/share/elasticsearch/bin/plugin -install elasticsearch/elasticsearch-analysis-icu/2.4.1
+sudo /usr/share/elasticsearch/bin/plugin -install elasticsearch/elasticsearch-analysis-stempel/2.4.1
 ```
 
-This is how you generally install plugins - there are some useful plugins for development such as marvel/sense
+This is how you generally install plugins - there are some useful plugins for development such as marvel/sense although these are of not much benefit if you don't intend to interact directly with ES.
 
 ## Run Elasticsearch
 To start elasticsearch (one time) run:
