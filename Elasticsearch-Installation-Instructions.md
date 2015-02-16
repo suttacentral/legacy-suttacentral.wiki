@@ -49,8 +49,8 @@ This will result in ES using 500mb of memory. Do not set ES_HEAP_SIZE to less th
 ## Install Plugins
 To install the icu plugin and polish analysis plugin, run:
 ```sh
-sudo /usr/share/elasticsearch/bin/plugin -install elasticsearch/elasticsearch-analysis-icu/2.4.1
-sudo /usr/share/elasticsearch/bin/plugin -install elasticsearch/elasticsearch-analysis-stempel/2.4.1
+sudo /usr/share/elasticsearch/bin/plugin -install elasticsearch/elasticsearch-analysis-icu/2.4.2
+sudo /usr/share/elasticsearch/bin/plugin -install elasticsearch/elasticsearch-analysis-stempel/2.4.2
 ```
 
 This is how you generally install plugins - there are some useful plugins for development such as marvel/sense although these are of not much benefit if you don't intend to interact directly with ES.
