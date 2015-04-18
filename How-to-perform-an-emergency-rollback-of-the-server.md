@@ -20,4 +20,4 @@ cd suttacentral
 git checkout master
 exit
 ```
-Then perform the `invoke` task to deploy changes to the server. If you aren't able to fix the problem yourself, inform the primary administrator that you've performed an emergency rollback. Note that rolling back in this way has no affect on the git repository, it doesn't require reverting commits, it just makes the server use an older state of the files.
+Then perform the `invoke` task to deploy changes to the server. If you aren't able to fix the problem yourself, inform the primary administrator that you've performed an emergency rollback so they know to perform the checkout step. Note that rolling back in this way has no affect on the git repository, it doesn't require reverting commits, it just makes the server use an older state of the files.
