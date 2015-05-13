@@ -67,3 +67,31 @@ If you _do_ want Elasticsearch to run all the time, add it as a service:
 sudo update-rc.d elasticsearch defaults 95 10
 sudo /etc/init.d/elasticsearch start
 ```
+
+# How to Update Elasticsearch
+
+## Update from 1.4 to 1.5
+Assuming you have followed the previous installation instructions, this is how to upgrade to 1.5
+
+Update the apt-get repository version from 1.4 to 1.5
+```sh
+sudo sed -ri 's|/1.4/|/1.5/|' /etc/apt/sources.list.d/elasticsearch.list
+sudo apt-get update
+sudo apt-get install elasticsearch
+```
+
+Update the plugins
+```sh
+cd /usr/share/elasticsearch/
+# Clear the old plugin versions
+sudo rm -r plugins/*
+# Install new versions
+sudo bin/plugin install elasticsearch/elasticsearch-analysis-stempel/2.5.0
+sudo bin/plugin install elasticsearch/elasticsearch-analysis-icu/2.5.0
+sudo bin/plugin install elasticsearch/marvel/latest
+```
+
+Finally restart elasticsearch:
+```sh
+sudo service elasticsearch restart
+```
