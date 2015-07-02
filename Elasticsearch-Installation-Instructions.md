@@ -80,7 +80,25 @@ sudo apt-get update
 sudo apt-get install elasticsearch
 ```
 
-Update the plugins
+### Ensure that Elasticsearch is reading it's configuration file
+
+For some reason the default Elasticsearch configuration with Ubuntu can result in Elasticsearch not reading its configuration file. To remedy this, edit `/etc/default/elasticsearch`
+
+There are five lines which you should uncomment:
+```text
+#LOG_DIR=/var/log/elasticsearch
+
+#DATA_DIR=/var/lib/elasticsearch
+
+#WORK_DIR=/tmp/elasticsearch
+
+#CONF_DIR=/etc/elasticsearch
+
+#CONF_FILE=/etc/elasticsearch/elasticsearch.yml
+```
+
+### Update the plugins
+
 ```sh
 cd /usr/share/elasticsearch/
 # Clear the old plugin versions
