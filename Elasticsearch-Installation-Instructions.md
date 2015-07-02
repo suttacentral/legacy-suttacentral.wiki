@@ -80,7 +80,7 @@ sudo apt-get update
 sudo apt-get install elasticsearch
 ```
 
-### Ensure that Elasticsearch is reading it's configuration file
+### Ensure that Elasticsearch is reading its configuration file
 
 For some reason the default Elasticsearch configuration with Ubuntu can result in Elasticsearch not reading its configuration file. To remedy this, edit `/etc/default/elasticsearch`
 
