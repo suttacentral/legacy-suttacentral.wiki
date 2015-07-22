@@ -34,18 +34,19 @@ In the section on plugins, add the following line:
 `plugin.mandatory: analysis-icu`
 Sutta Central requires the ICU plugin for all the exotic languages.
 
-Finally in order to have the new Pali Lookup dictionary work on Localhost, you should add the CORS settings to the end of the file:
+Finally in order to have the new Pali Lookup dictionary work on localhost, you should add the CORS settings to the end of the file:
 
 ```text
 http.cors.enabled: true
 http.cors.allow-origin: /https?:\/\/localhost(:[0-9]+)?/
 http.cors.allow-methods: ['GET', 'OPTIONS']
 ```
+*(Technically you can also run Elasticsearch behind Nginx and have Nginx do the CORS, this is how it is done on staging/production, but is overkill for development)*
 
 Those are the only modifications to be done to `elasticsearch.yml`, but if you want to further restrict memory use, open `/etc/default/elasticsearch`
 And set `ES_HEAP_SIZE=256m`
 
-This will result in ES using 500mb of memory. Do not set ES_HEAP_SIZE to less than 256m as you may get OOM (out of memory errors)
+This will result in ES using about 500mb of memory. Do not set ES_HEAP_SIZE to less than 256m as you may get OOM (out of memory errors)
 
 ## Install Plugins
 To install the icu plugin and polish analysis plugin, run:
