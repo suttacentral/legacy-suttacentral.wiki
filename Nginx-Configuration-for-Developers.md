@@ -43,7 +43,9 @@ cd /etc/nginx/sites-enabled
 sudo ln -s ../sites-available/sc-local
 ```
 
-Finally you need to tell nginx to reload config:
+Note that by default, when you install nginx you get a "welcome to nginx" page, this is created by `sites-enabled/default` - make sure to delete the `default` symlink as it can override your actual configuration  (you can safely keep `sites-available/default` - nginx wont read it). Another thing to beware of is some editors, such as gedit, create automatic backups (ending with ~), this won't happen if you edit files in `sites-available` and only symlink from `sites-enabled`, but if you edit files under `sites-enabled` you can get these backup files being created there, and Nginx will cheerfully read them as by default it reads everything under sites-enabled without regard for file extension, this can be very confusing both for Nginx, as it sees a collision, and you as you may see old configuration taking precedence over new. So make sure to either only edit under `sites-available`, or make sure to remove all backups under `sites-enabled`.
+
+Finally after any changes to configuration you need to tell nginx to reload config:
 ```bash
 sudo nginx -s reload
 ```
