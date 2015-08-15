@@ -44,9 +44,9 @@ http.cors.allow-methods: ['GET', 'OPTIONS']
 *(Technically you can also run Elasticsearch behind Nginx and have Nginx do the CORS, this is how it is done on staging/production, but is overkill for development)*
 
 Those are the only modifications to be done to `elasticsearch.yml`, but if you want to further restrict memory use, open `/etc/default/elasticsearch`
-And set `ES_HEAP_SIZE=256m`
+And set `ES_HEAP_SIZE=512m`
 
-This will result in ES using about 500mb of memory. Do not set ES_HEAP_SIZE to less than 256m as you may get OOM (out of memory errors)
+This will result in ES using about 1GB of memory. Do not set ES_HEAP_SIZE to less than 256m as you will get OOM (out of memory) errors. A value of less than 512m is not recommended as SuttaCentral's indexes take up quite a lot of memory and ES will probably start swapping excessively, which defeats the purpose of trying to restrict ES's resource use.
 
 ## Install Plugins
 To install the icu plugin and polish analysis plugin, run:
