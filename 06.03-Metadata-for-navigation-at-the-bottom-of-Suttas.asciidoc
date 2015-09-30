@@ -1,3 +1,0 @@
-<a href="#" rel="prev" class="previous">◀ PREVIOUS SUTTA</a>
-<a href="#" class="top">▲ TOP</a>
-<a href="#" rel="next" class="next" rel="prefetch">NEXT SUTTA ▶</a>

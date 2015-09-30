@@ -1,1 +1,0 @@
-SuttaCentral is hosted on a VPS (Virtual Private Server) from a company called Mammoth Networks, located in Australia (https://www.mammoth.net.au/).

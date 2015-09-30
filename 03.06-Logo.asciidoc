@@ -1,1 +1,0 @@
-A simple logo was designed, using the same gold background and blue text as the site header, but reading “SC”, set in Skolar. This appears as a favicon and a mobile touch-screen icon. 
