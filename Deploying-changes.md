@@ -30,9 +30,9 @@ First of all, the server performs `git pull` in the suttacentral and suttacentra
 
 This will typically cause a few seconds of downtime.
 
-# Things which must be done manually.
+## Things which must be done manually.
 
 Not everything has associated invoke tasks. A few things must be done manually.
 
-## Nginx Config
+### Nginx Config
 CherryPy runs behind Nginx. You can edit the Nginx config files under `/etc/nginx/sites-available`, you can then reload with `nginx -s reload`, if the configuration files have syntax errors, Nginx will *refuse to load them* and continue using its existing config, otherwise the changes will be immediately live. Reloading Nginx config is a zero downtime action.
