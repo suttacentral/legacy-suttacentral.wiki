@@ -1,4 +1,10 @@
-# SuttaCentral Developer Setup
+# SuttaCentral Developer Setup Guide
+
+This is a complete guide to setting up a development environment for SuttaCentral,
+including the installation of all required components.
+
+Please note that this guide is for Ubuntu/Debian, however with very
+minor modifications it will work on other *nix systems.
 
 ## 1. Install pyenv python virtual environment
 
@@ -120,3 +126,9 @@ killall cherryd
 ```
 
 This kills the cherrypy webserver.
+
+## What's next?
+
+In order to make search fully functional you will need to 
+[[install elasticsearch|Elasticsearch Installation Instructions]], but
+this is not required for basic site functionality.
