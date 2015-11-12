@@ -14,9 +14,9 @@ sudo rm /etc/apt/sources.list.d/elasticsearch*
 ```
 *It may also be possible that `/etc/apt/sources.list` will contain an elasticsearch entry, but not if it was installed via past instructions on this wiki*
 
-## Install Elasticsearch 1.7 via PPA
+## Install Elasticsearch 2.0 via PPA
 A ppa is provided for Ubuntu/Debian, instructions are given here:
-https://www.elastic.co/guide/en/elasticsearch/reference/1.7/setup-repositories.html
+https://www.elastic.co/guide/en/elasticsearch/reference/2.0/setup-repositories.html
 
 Follow the instructions on that page under 'APT' for Ubuntu/Debian.
 
@@ -51,17 +51,9 @@ This will result in ES using about 1GB of memory. Do not set ES_HEAP_SIZE to les
 ## Install Plugins
 To install the icu plugin and polish analysis plugin, run:
 ```bash
-sudo /usr/share/elasticsearch/bin/plugin -install elasticsearch/elasticsearch-analysis-icu/2.7.0
-sudo /usr/share/elasticsearch/bin/plugin -install elasticsearch/elasticsearch-analysis-stempel/2.7.0
+sudo /usr/share/elasticsearch/bin/plugin install analysis-icu
+sudo /usr/share/elasticsearch/bin/plugin install analysis-stempel
 ```
-
-This is how you generally install plugins - there are some useful plugins for development such as marvel/sense although these are of not much benefit if you don't intend to interact directly with ES, and they do slightly increase the load on the elasticsearch server. If you do wish to use marvel/sense, install the plugin like so:
-```bash
-sudo /usr/share/elasticsearch/bin/plugin -install elasticsearch/marvel/latest
-```
-
-Kibana (service monitoring): http://localhost:9200/_plugin/marvel/kibana/index.html
-Sense (interactive queries): http://localhost:9200/_plugin/marvel/sense/index.html
 
 ## Run Elasticsearch
 To start elasticsearch (one time) run:
