@@ -16,7 +16,7 @@ sudo rm /etc/apt/sources.list.d/elasticsearch*
 
 ## Install Elasticsearch 2.0 via PPA
 A ppa is provided for Ubuntu/Debian, instructions are given here:
-https://www.elastic.co/guide/en/elasticsearch/reference/2.0/setup-repositories.html
+https://www.elastic.co/guide/en/elasticsearch/reference/2.0/setup-repositories.html#_apt
 
 Follow the instructions on that page under 'APT' for Ubuntu/Debian.
 
