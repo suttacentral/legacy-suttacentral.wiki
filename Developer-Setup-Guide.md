@@ -38,9 +38,9 @@ Install build dependencies
 
 `sudo apt-get install zlib1g-dev libncurses5-dev libreadline-dev libssl-dev libbz2-dev libsqlite3-dev tk-dev libgdbm-dev`
 
-Install python3.4 (3.4 has superior virtual environment support)
+Install python3.5 
 
-`pyenv install 3.4.1`
+`pyenv install 3.5.0`
 
 
 ## 2. Clone the Sutta Central Git Repository
@@ -63,7 +63,7 @@ git clone https://github.com/suttacentral/suttacentral-data.git data
 
 ## 3. Create a virtual environment for sutta central
 
-`pyenv virtualenv 3.4.1 suttacentral`
+`pyenv virtualenv 3.5.0 suttacentral`
 
 Specify that the suttacentral project is to use that virtual environment
 
@@ -88,8 +88,6 @@ Install package build dependencies
 Use pip to download and install all required python packages
 
 `pip install -r requirements.txt`
-
-Note that the .pyenv folder can be zipped up and copied to another user account or sometimes even other linuxes (depending on library compatibility), easily duplicating the environment. This works because it is contained entirely within the home folder and has no symlinks to system files. However doing so may not be recommended and pyenv uses symlinks which may result in problems.
 
 
 ## 5. Install external programs used by the Sutta Central invoke scripts
