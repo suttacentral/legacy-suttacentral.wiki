@@ -5,7 +5,7 @@ https://github.com/suttacentral/pootle
 
 >DISCLAIMER: The process of installing pootle may induce thoughts of suicide and cause temporary insanity and/or permanent psychological damage. These instructions are designed to minimize the possibility of such an eventuality.
 
-We will install Pootle into ~/pootle
+We will install Pootle into ~/pootle, if the folder `pootle` already exists I suggest removing it or renaming it to something else (i.e. `mv pootle pootle.old`)
 
 ```bash
 cd ~
