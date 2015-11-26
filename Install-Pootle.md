@@ -18,6 +18,7 @@ git clone git@github.com:suttacentral/pootle.git
 Pootle2.7 requires redis, for newer versions of Ubuntu the repository version should suffice:
 ```bash
 sudo apt-get install redis-server
+sudo services redis-server start
 ```
 
 ## Setup a python environment
