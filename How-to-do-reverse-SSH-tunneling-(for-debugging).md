@@ -1,0 +1,18 @@
+This is a technique for allowing one developer to log into the machine of another developer, using a server with a public IP as an intermediate. This requires both devs have the ability to log into the server in question. We will use our VPS server as the intermediate.
+
+The debugee runs this:
+```
+ssh -f -N -T -R13579:localhost:22 USER@vps.suttacentral.net
+```
+
+This creates a tunnel to the server with an open entrance, it essentially links the debugees machine to the server via port 13579.
+
+The debugger runs this:
+```
+ssh -t USER@vps.suttacentral.net "ssh -p 22222 USER@localhost"
+```
+
+Debugger should now be able to log into debugees machine - assuming they have a valid account and password or ssh keys. Once logged in they can run something like this:
+```
+wall "Boo! I'm the ghost in your machine!"
+```
