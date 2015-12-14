@@ -9,7 +9,7 @@ This creates a tunnel to the server with an open entrance, it essentially links 
 
 The debugger runs this:
 ```
-ssh -t USER@vps.suttacentral.net "ssh -p 22222 USER@localhost"
+ssh -t USER@vps.suttacentral.net "ssh -p 13579 USER@localhost"
 ```
 
 Debugger should now be able to log into debugees machine - assuming they have a valid account and password or ssh keys. Once logged in they can run something like this:
