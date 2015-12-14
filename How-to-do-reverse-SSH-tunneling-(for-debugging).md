@@ -5,7 +5,7 @@ The debugee runs this:
 ssh -f -N -T -R13579:localhost:22 USER@vps.suttacentral.net
 ```
 
-This creates a tunnel to the server with an open entrance, it essentially links the debugees machine to the server via port 13579.
+This creates a tunnel to the server with an open entrance, it essentially links the debugees machine to the server via port 13579 on the server.
 
 The debugger runs this:
 ```
