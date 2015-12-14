@@ -16,3 +16,5 @@ Debugger should now be able to log into debugees machine - assuming they have a 
 ```
 wall "Boo! I'm the ghost in your machine!"
 ```
+
+And do anything else which the user account they have access to is privileged to do.
