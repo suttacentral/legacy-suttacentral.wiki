@@ -21,6 +21,12 @@ sudo apt-get install redis-server
 sudo service redis-server start
 ```
 
+## Install MariaDB (If needed)
+Install via instructions at:
+https://downloads.mariadb.org/mariadb/repositories
+And also run:
+sudo apt-get install libmariadbclient-dev
+
 ## Setup a python environment
 
 Pootle uses python >= 2.7 < 3, it is assumed that pyenv is already installed and configured.
@@ -29,6 +35,9 @@ cd pootle
 pyenv install 2.7.10
 pyenv virtualenv 2.7.10 pootle
 pyenv local pootle
+
+# Install dependencies for python packages
+sudo apt-get install libjpeg-dev
 
 # Install Python Dependencies
 pip install -r requirements/dev.txt
@@ -40,7 +49,7 @@ pip install -e .
 
 ## Setup MySQL Database
 
-(you can of course use MariaDB)
+(you can of course use MariaDB - in this case install using instructions here - https://downloads.mariadb.org/mariadb/repositories)
 
 First get a MySQL prompt
 ```bash
