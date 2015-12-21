@@ -67,3 +67,8 @@ If you **do** want Elasticsearch to run all the time, add it as a service as ins
 ```bash
 sudo update-rc.d elasticsearch defaults 95 10
 ```
+
+## A warning about Upgrades
+Elasticsearch will break when upgraded if the plugins are not also updated. Elasticsearch will automatically be upgraded by `sudo apt-get upgrade`, and it might even be the case that the plugins haven't been updated for the latest released version. 
+To prevent this, it is a good idea to put the elasticsearch package on hold to prevent apt upgrading it:
+`sudo apt-mark hold elasticsearch`
