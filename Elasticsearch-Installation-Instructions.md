@@ -20,6 +20,14 @@ https://www.elastic.co/guide/en/elasticsearch/reference/2.0/setup-repositories.h
 
 Follow the instructions on that page under 'APT' for Ubuntu/Debian.
 
+But instead of running `sudo apt-get install elasticsearch`, run this:
+```
+sudo apt-get install elasticsearch=2.0.0
+sudo apt-mark hold elasticsearch
+```
+
+Which will install precisely version 2.0.0 and prevent apt-get upgrading it. (this is for plugin compatibility reasons).
+
 ## Modify Configuration
 Once Elasticsearch has been installed modify the config, open `/etc/elasticsearch/elasticsearch.yml` in your text editor of choice.
 
